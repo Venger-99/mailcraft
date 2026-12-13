@@ -8252,11 +8252,6 @@ msgid "Low on top"
 msgstr ""
 
 #. interface
-#: crates/ui-egui/src/dialogs.rs
-msgid "Made by UCS Labs"
-msgstr ""
-
-#. interface
 #: crates/ui-egui/src/backstage.rs
 msgid "Made by its contributors:"
 msgstr ""

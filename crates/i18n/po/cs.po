@@ -9970,12 +9970,6 @@ msgid "Low on top"
 msgstr "Nízká nahoře"
 
 #. interface
-#: crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "Made by UCS Labs"
-msgstr "Vytvořilo UCS Labs"
-
-#. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
 msgid "Made by its contributors:"
@@ -32238,6 +32232,10 @@ msgstr "−Binární"
 #, fuzzy
 msgid "−Lines"
 msgstr "−Řádky"
+
+#, fuzzy
+#~ msgid "Made by UCS Labs"
+#~ msgstr "Vytvořilo UCS Labs"
 
 #, fuzzy
 #~ msgid "Downloading {done} of {all} · {large} large messages download when opened"

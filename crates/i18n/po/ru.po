@@ -9897,12 +9897,6 @@ msgid "Low on top"
 msgstr "Сначала низкая"
 
 #. interface
-#: crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "Made by UCS Labs"
-msgstr "Разработано UCS Labs"
-
-#. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
 msgid "Made by its contributors:"
@@ -32043,6 +32037,10 @@ msgstr "−Двоичн."
 #, fuzzy
 msgid "−Lines"
 msgstr "−Строки"
+
+#, fuzzy
+#~ msgid "Made by UCS Labs"
+#~ msgstr "Разработано UCS Labs"
 
 #, fuzzy
 #~ msgid "it is a drawing of a kind that isn't shown (SVG)"

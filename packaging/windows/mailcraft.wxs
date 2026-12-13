@@ -4,7 +4,7 @@
   `wix extension add -g WixToolset.UI.wixext/5.0.2` and the same for WixToolset.Util.wixext).
   Built by package.ps1:
 
-    wix build mailcraft.wxs -arch x64 -ext WixToolset.UI.wixext -ext WixToolset.Util.wixext
+    wix build mailcraft.wxs -arch x64 -culture ru-RU -ext WixToolset.UI.wixext -ext WixToolset.Util.wixext
       -d Version=1.2.3 -d BinDir=... -d IconPath=... -d LicenseRtf=... -o out.msi
 
   Per-machine install into Program Files with a Start Menu shortcut. The installer shows the
@@ -17,14 +17,14 @@
 -->
 <Wix xmlns="http://wixtoolset.org/schemas/v4/wxs" xmlns:ui="http://wixtoolset.org/schemas/v4/wxs/ui">
   <Package
-      Name="MailCraft"
-      Manufacturer="MailCraft contributors"
+      Name="MailCraft — русская сборка (неофициальная)"
+      Manufacturer="Venger-99"
       Version="$(var.Version)"
       UpgradeCode="647FB3CC-7876-4DC8-84D9-CE2DD295D1C7"
       Scope="perMachine"
       Compressed="yes"
-      Language="1033">
-    <SummaryInformation Description="MailCraft mail and calendar" Manufacturer="MailCraft contributors" />
+      Language="1049" Codepage="1251">
+    <SummaryInformation Codepage="1251" Description="Почта и календарь MailCraft" Manufacturer="Venger-99" />
     <!-- Any other version replaces the one installed: a newer one, the same X.Y.Z (successive
          pre-releases of one X.Y.Z replace each other; MSI versions are numeric, so 1.2.3-rc.1 and
          1.2.3-rc.2 are both 1.2.3; AllowDowngrades takes in AllowSameVersionUpgrades) and an
@@ -36,9 +36,9 @@
 
     <Icon Id="MailcraftIcon.ico" SourceFile="$(var.IconPath)" />
     <Property Id="ARPPRODUCTICON" Value="MailcraftIcon.ico" />
-    <Property Id="ARPURLINFOABOUT" Value="https://github.com/UCSLabs/mailcraft" />
-    <Property Id="ARPURLUPDATEINFO" Value="https://github.com/UCSLabs/mailcraft" />
-    <Property Id="ARPHELPLINK" Value="https://github.com/UCSLabs/mailcraft/issues" />
+    <Property Id="ARPURLINFOABOUT" Value="https://github.com/Venger-99/mailcraft" />
+    <Property Id="ARPURLUPDATEINFO" Value="https://github.com/Venger-99/mailcraft" />
+    <Property Id="ARPHELPLINK" Value="https://github.com/Venger-99/mailcraft/issues" />
 
     <!-- Installer UI (#198): WixUI_Minimal is welcome + license, progress, then a finish page so
          people can see the install worked. Its dialogs and bitmaps are WiX's own
@@ -46,7 +46,7 @@
          LICENSE-APACHE. The finish page offers to launch MailCraft (ticked by default) through
          WixShellExec (WixToolset.Util.wixext); silent installs (/qn) never show it. -->
     <WixVariable Id="WixUILicenseRtf" Value="$(var.LicenseRtf)" />
-    <Property Id="WIXUI_EXITDIALOGOPTIONALCHECKBOXTEXT" Value="Launch MailCraft" />
+    <Property Id="WIXUI_EXITDIALOGOPTIONALCHECKBOXTEXT" Value="Запустить MailCraft" />
     <Property Id="WIXUI_EXITDIALOGOPTIONALCHECKBOX" Value="1" />
     <Property Id="WixShellExecTarget" Value="[#MailcraftExe]" />
     <CustomAction Id="LaunchMailcraft" BinaryRef="Wix4UtilCA_$(sys.BUILDARCHSHORT)" DllEntry="WixShellExec"
@@ -79,7 +79,7 @@
       <Component Id="MailcraftApp" Guid="6883EF8E-7160-4B89-85C5-0DB6E7264E61">
         <File Id="MailcraftExe" Source="$(var.BinDir)\mailcraft.exe" KeyPath="yes">
           <Shortcut Id="StartMenuShortcut" Directory="ProgramMenuFolder" Name="MailCraft"
-              Description="MailCraft mail and calendar" WorkingDirectory="INSTALLFOLDER" Advertise="yes"
+              Description="Почта и календарь MailCraft" WorkingDirectory="INSTALLFOLDER" Advertise="yes"
               Icon="MailcraftIcon.ico" IconIndex="0">
             <!-- The AppUserModelID Windows knows MailCraft by: it shows the program's desktop
                  alerts (toasts) only for a program it knows by such a shortcut
@@ -103,35 +103,35 @@
       <Component Id="MailcraftFileTypes" Guid="D5E14B14-1BE0-4E96-A849-E5F04AC4D6BB">
         <RegistryValue Root="HKLM" Key="Software\RegisteredApplications" Name="MailCraft" Value="Software\MailCraft\Capabilities" Type="string" KeyPath="yes" />
         <RegistryValue Root="HKLM" Key="Software\MailCraft\Capabilities" Name="ApplicationName" Value="MailCraft" Type="string" />
-        <RegistryValue Root="HKLM" Key="Software\MailCraft\Capabilities" Name="ApplicationDescription" Value="Mail, calendar, contacts and tasks; opens messages, calendar files and contact cards." Type="string" />
+        <RegistryValue Root="HKLM" Key="Software\MailCraft\Capabilities" Name="ApplicationDescription" Value="Почта, календарь, контакты и задачи. Открывает сообщения, календари и карточки контактов." Type="string" />
         <RegistryValue Root="HKLM" Key="Software\MailCraft\Capabilities" Name="ApplicationIcon" Value="&quot;[#MailcraftExe]&quot;,0" Type="string" />
         <RegistryValue Root="HKLM" Key="Software\Classes\Applications\mailcraft.exe" Name="FriendlyAppName" Value="MailCraft" Type="string" />
         <RegistryValue Root="HKLM" Key="Software\Classes\Applications\mailcraft.exe\shell\open\command" Value="&quot;[#MailcraftExe]&quot; &quot;%1&quot;" Type="string" />
 
-        <ProgId Id="MailCraft.Message" Description="Email Message" Icon="MailcraftExe" IconIndex="0" />
+        <ProgId Id="MailCraft.Message" Description="Электронное письмо" Icon="MailcraftExe" IconIndex="0" />
         <RegistryValue Root="HKLM" Key="Software\Classes\MailCraft.Message\shell\open\command" Value="&quot;[#MailcraftExe]&quot; &quot;%1&quot;" Type="string" />
         <RegistryValue Root="HKLM" Key="Software\Classes\.eml\OpenWithProgids" Name="MailCraft.Message" Value="" Type="string" />
         <RegistryValue Root="HKLM" Key="Software\Classes\Applications\mailcraft.exe\SupportedTypes" Name=".eml" Value="" Type="string" />
         <RegistryValue Root="HKLM" Key="Software\MailCraft\Capabilities\FileAssociations" Name=".eml" Value="MailCraft.Message" Type="string" />
 
-        <ProgId Id="MailCraft.Calendar" Description="iCalendar File" Icon="MailcraftExe" IconIndex="0" />
+        <ProgId Id="MailCraft.Calendar" Description="Файл iCalendar" Icon="MailcraftExe" IconIndex="0" />
         <RegistryValue Root="HKLM" Key="Software\Classes\MailCraft.Calendar\shell\open\command" Value="&quot;[#MailcraftExe]&quot; &quot;%1&quot;" Type="string" />
         <RegistryValue Root="HKLM" Key="Software\Classes\.ics\OpenWithProgids" Name="MailCraft.Calendar" Value="" Type="string" />
         <RegistryValue Root="HKLM" Key="Software\Classes\Applications\mailcraft.exe\SupportedTypes" Name=".ics" Value="" Type="string" />
         <RegistryValue Root="HKLM" Key="Software\MailCraft\Capabilities\FileAssociations" Name=".ics" Value="MailCraft.Calendar" Type="string" />
 
-        <ProgId Id="MailCraft.Contact" Description="vCard File" Icon="MailcraftExe" IconIndex="0" />
+        <ProgId Id="MailCraft.Contact" Description="Файл vCard" Icon="MailcraftExe" IconIndex="0" />
         <RegistryValue Root="HKLM" Key="Software\Classes\MailCraft.Contact\shell\open\command" Value="&quot;[#MailcraftExe]&quot; &quot;%1&quot;" Type="string" />
         <RegistryValue Root="HKLM" Key="Software\Classes\.vcf\OpenWithProgids" Name="MailCraft.Contact" Value="" Type="string" />
         <RegistryValue Root="HKLM" Key="Software\Classes\Applications\mailcraft.exe\SupportedTypes" Name=".vcf" Value="" Type="string" />
         <RegistryValue Root="HKLM" Key="Software\MailCraft\Capabilities\FileAssociations" Name=".vcf" Value="MailCraft.Contact" Type="string" />
 
-        <ProgId Id="MailCraft.MailFolder" Description="Mail Folder File" Icon="MailcraftExe" IconIndex="0" />
+        <ProgId Id="MailCraft.MailFolder" Description="Файл почтовой папки" Icon="MailcraftExe" IconIndex="0" />
         <RegistryValue Root="HKLM" Key="Software\Classes\MailCraft.MailFolder\shell\open\command" Value="&quot;[#MailcraftExe]&quot; &quot;%1&quot;" Type="string" />
         <RegistryValue Root="HKLM" Key="Software\Classes\.mbox\OpenWithProgids" Name="MailCraft.MailFolder" Value="" Type="string" />
         <RegistryValue Root="HKLM" Key="Software\Classes\Applications\mailcraft.exe\SupportedTypes" Name=".mbox" Value="" Type="string" />
 
-        <ProgId Id="MailCraft.Mailbox" Description="MailCraft Mailbox" Icon="MailcraftExe" IconIndex="0" />
+        <ProgId Id="MailCraft.Mailbox" Description="Почтовый ящик MailCraft" Icon="MailcraftExe" IconIndex="0" />
         <RegistryValue Root="HKLM" Key="Software\Classes\MailCraft.Mailbox\shell\open\command" Value="&quot;[#MailcraftExe]&quot; &quot;%1&quot;" Type="string" />
         <RegistryValue Root="HKLM" Key="Software\Classes\.mailcraft\OpenWithProgids" Name="MailCraft.Mailbox" Value="" Type="string" />
         <RegistryValue Root="HKLM" Key="Software\Classes\Applications\mailcraft.exe\SupportedTypes" Name=".mailcraft" Value="" Type="string" />
@@ -139,7 +139,7 @@
         <RegistryValue Root="HKLM" Key="Software\Classes\.mailcraft" Value="MailCraft.Mailbox" Type="string" />
 
         <!-- mailto: links. `URL Protocol` marks the ProgId as a link handler. -->
-        <ProgId Id="MailCraft.Url.mailto" Description="MailCraft Mail Link" Icon="MailcraftExe" IconIndex="0" />
+        <ProgId Id="MailCraft.Url.mailto" Description="Почтовая ссылка MailCraft" Icon="MailcraftExe" IconIndex="0" />
         <RegistryValue Root="HKLM" Key="Software\Classes\MailCraft.Url.mailto" Name="URL Protocol" Value="" Type="string" />
         <RegistryValue Root="HKLM" Key="Software\Classes\MailCraft.Url.mailto\shell\open\command" Value="&quot;[#MailcraftExe]&quot; &quot;%1&quot;" Type="string" />
         <RegistryValue Root="HKLM" Key="Software\MailCraft\Capabilities\URLAssociations" Name="mailto" Value="MailCraft.Url.mailto" Type="string" />

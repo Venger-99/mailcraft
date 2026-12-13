@@ -9926,12 +9926,6 @@ msgid "Low on top"
 msgstr "低を上に表示"
 
 #. interface
-#: crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "Made by UCS Labs"
-msgstr "UCS Labs によって作成"
-
-#. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
 msgid "Made by its contributors:"
@@ -31782,6 +31776,10 @@ msgstr "−バイナリ"
 #, fuzzy
 msgid "−Lines"
 msgstr "−行"
+
+#, fuzzy
+#~ msgid "Made by UCS Labs"
+#~ msgstr "UCS Labs によって作成"
 
 #, fuzzy
 #~ msgid "Downloading {done} of {all} · {large} large messages download when opened"

@@ -9485,12 +9485,6 @@ msgid "Low on top"
 msgstr "Basse en haut"
 
 #. interface
-#: crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "Made by UCS Labs"
-msgstr "Réalisé par UCS Labs"
-
-#. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
 msgid "Made by its contributors:"
@@ -31331,6 +31325,10 @@ msgstr "−Bin"
 #: crates/ui-egui/src/credits.rs
 msgid "−Lines"
 msgstr "−Lignes"
+
+#, fuzzy
+#~ msgid "Made by UCS Labs"
+#~ msgstr "Réalisé par UCS Labs"
 
 #, fuzzy
 #~ msgid "Downloading {done} of {all} · {large} large messages download when opened"

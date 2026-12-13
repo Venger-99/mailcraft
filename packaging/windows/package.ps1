@@ -117,7 +117,7 @@ function ConvertTo-RtfText([string] $Text) {
 }
 $paragraphs = [System.Collections.Generic.List[string]]::new()
 $paragraphs.Add('\b MailCraft\b0')
-$paragraphs.Add((ConvertTo-RtfText 'MailCraft is dual-licensed under the MIT License or the Apache License, Version 2.0, at your option. Both license texts follow. Bundled fonts and other third-party material keep their own open licenses, listed in NOTICE and ATTRIBUTION.md at https://github.com/UCSLabs/mailcraft. The US English spelling dictionary keeps its own copyright notice, installed beside the program as LICENSE-en_US-dictionary.txt.'))
+$paragraphs.Add((ConvertTo-RtfText 'Вы можете использовать MailCraft на условиях лицензии MIT или Apache 2.0. Ниже приведены оригиналы обеих лицензий. Условия использования шрифтов и других сторонних материалов указаны в NOTICE и ATTRIBUTION.md в репозитории https://github.com/Venger-99/mailcraft. Сведения об авторских правах на словарь американского английского языка находятся в файле LICENSE-en_US-dictionary.txt рядом с программой.'))
 foreach ($file in 'LICENSE-MIT', 'LICENSE-APACHE') {
   $title = $true  # each file opens with its license's name: show it bold
   foreach ($para in ((Get-Content -Raw (Join-Path $Root $file)) -split '\r?\n\s*\r?\n')) {
@@ -137,7 +137,7 @@ Copy-Item (Join-Path $Root 'assets\dictionaries\en_US\README_en_US.txt') (Join-P
 
 $Msi = Join-Path $Dist "mailcraft-$Version-windows-$Arch.msi"
 Invoke-Native 'wix build' {
-  wix build (Join-Path $PSScriptRoot 'mailcraft.wxs') -arch $Arch `
+  wix build (Join-Path $PSScriptRoot 'mailcraft.wxs') -arch $Arch -culture ru-RU `
     -ext WixToolset.UI.wixext -ext WixToolset.Util.wixext `
     -d "Version=$MsiVersion" -d "BinDir=$Stage" -d "IconPath=$(Join-Path $Root 'assets\app-icon\mailcraft.ico')" `
     -d "LicenseRtf=$LicenseRtf" `

@@ -9923,12 +9923,6 @@ msgid "Low on top"
 msgstr "低重要性在上"
 
 #. interface
-#: crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "Made by UCS Labs"
-msgstr "由 UCS Labs 制作"
-
-#. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
 msgid "Made by its contributors:"
@@ -31777,6 +31771,10 @@ msgstr "−二进制"
 #, fuzzy
 msgid "−Lines"
 msgstr "−行"
+
+#, fuzzy
+#~ msgid "Made by UCS Labs"
+#~ msgstr "由 UCS Labs 制作"
 
 #, fuzzy
 #~ msgid "Downloading {done} of {all} · {large} large messages download when opened"

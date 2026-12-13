@@ -9951,12 +9951,6 @@ msgid "Low on top"
 msgstr "Düşük en üstte"
 
 #. interface
-#: crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "Made by UCS Labs"
-msgstr "UCS Labs tarafından yapılmıştır"
-
-#. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
 msgid "Made by its contributors:"
@@ -32013,6 +32007,10 @@ msgstr "−İkili"
 #, fuzzy
 msgid "−Lines"
 msgstr "−Satır"
+
+#, fuzzy
+#~ msgid "Made by UCS Labs"
+#~ msgstr "UCS Labs tarafından yapılmıştır"
 
 #, fuzzy
 #~ msgid "Downloading {done} of {all} · {large} large messages download when opened"

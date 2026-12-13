@@ -9949,12 +9949,6 @@ msgid "Low on top"
 msgstr "ჯერ დაბალი"
 
 #. interface
-#: crates/ui-egui/src/dialogs.rs
-#, fuzzy
-msgid "Made by UCS Labs"
-msgstr "შექმნილია UCS Labs-ის მიერ"
-
-#. interface
 #: crates/ui-egui/src/backstage.rs
 #, fuzzy
 msgid "Made by its contributors:"
@@ -32013,6 +32007,10 @@ msgstr "−Bin"
 #, fuzzy
 msgid "−Lines"
 msgstr "−სტრ."
+
+#, fuzzy
+#~ msgid "Made by UCS Labs"
+#~ msgstr "შექმნილია UCS Labs-ის მიერ"
 
 #, fuzzy
 #~ msgid "Downloading {done} of {all} · {large} large messages download when opened"

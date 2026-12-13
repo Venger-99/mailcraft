@@ -1,3 +1,13 @@
+## Русская предварительная сборка для Windows x64
+
+[Сборки Venger-99](https://github.com/Venger-99/mailcraft/releases) основаны на MailCraft и не имеют цифровой подписи. Это независимый проект без поддержки со стороны UCS Labs. MSI заменяет установленную версию MailCraft, даже более новую. Для знакомства запустите `mailcraft.exe --sample` из распакованного ZIP.
+
+Первоначальный русский перевод подготовил [@hypnosis](https://github.com/hypnosis) в [#2552](https://github.com/UCSLabs/mailcraft/pull/2552) и [#2556](https://github.com/UCSLabs/mailcraft/pull/2556).
+
+This is an unofficial, unsigned Russian preview based on MailCraft. It is not endorsed by UCS Labs. The MSI replaces existing installations. The documentation below describes the upstream project.
+
+---
+
 <div align="center">
 
 # MailCraft
