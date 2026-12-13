@@ -297,6 +297,12 @@ msgid ".pst file ({format})"
 msgstr "Fichier .pst ({format})"
 
 #. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid ".pst files"
+msgstr "Fichiers .pst"
+
+#. interface
 #: crates/ui-egui/src/ribbon.rs
 msgid "1 Line"
 msgstr "1 ligne"
@@ -1390,6 +1396,12 @@ msgstr "Tous les comptes"
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/CalendarEditor.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/CalendarScreen.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/CalendarSpeech.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/CalendarWeek.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/ReminderScheduler.kt crates/engine/src/cmd/calendar/share.rs crates/ui-egui/src/calendar_view.rs crates/ui-egui/src/forms.rs crates/ui-egui/src/printing.rs
 msgid "All day"
 msgstr "Toute la journée"
+
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "All files"
+msgstr "Tous les fichiers"
 
 #. android
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/SettingsModel.kt
@@ -2847,7 +2859,7 @@ msgid "Calendar and contacts need your permission: File › Info › Connect cal
 msgstr "Le calendrier et les contacts ont besoin de votre autorisation : Fichier › Informations › Connecter le calendrier et les contacts"
 
 #. interface
-#: crates/ui-egui/src/dav_settings.rs
+#: apps/mailcraft/src/file_dialogs.rs crates/ui-egui/src/dav_settings.rs
 #, fuzzy
 msgid "Calendars"
 msgstr "Calendriers"
@@ -3190,6 +3202,12 @@ msgstr "Fêter"
 #, fuzzy
 msgid "Center"
 msgstr "Centrer"
+
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "Certificate files (.p12, .pfx)"
+msgstr "Certificats (.p12, .pfx)"
 
 #. interface
 #: crates/ui-egui/src/address_book.rs crates/ui-egui/src/forms.rs crates/ui-egui/src/security.rs
@@ -4045,7 +4063,7 @@ msgid "Contact Changes to Send"
 msgstr "Modifications de contacts à envoyer"
 
 #. interface
-#: crates/ui-egui/src/address_book.rs crates/ui-egui/src/check_names.rs crates/ui-egui/src/dav_settings.rs crates/ui-egui/src/forms.rs crates/ui-egui/src/printing.rs
+#: apps/mailcraft/src/file_dialogs.rs crates/ui-egui/src/address_book.rs crates/ui-egui/src/check_names.rs crates/ui-egui/src/dav_settings.rs crates/ui-egui/src/forms.rs crates/ui-egui/src/printing.rs
 #, fuzzy
 msgid "Contacts"
 msgstr "Contacts"
@@ -5788,6 +5806,18 @@ msgstr "Adresse e-mail (facultatif)"
 msgid "Email addresses, one per line"
 msgstr "Adresses e-mail, une par ligne"
 
+#. interface
+#: crates/ui-egui/src/forms/junk.rs
+#, fuzzy
+msgid "Email from addresses or domain names on your Blocked Senders list will go to Junk Email as it arrives. A domain (@example.org) is that domain only, not its subdomains."
+msgstr "Les messages des adresses et domaines de la liste des expéditeurs bloqués vont directement dans le courrier indésirable. Un domaine (@example.org) ne couvre pas ses sous-domaines."
+
+#. interface
+#: crates/ui-egui/src/forms/junk.rs
+#, fuzzy
+msgid "Email from addresses or domain names on your Safe Senders list will never be treated as junk email. A domain (@example.org) is that domain only, not its subdomains."
+msgstr "Les messages des adresses et domaines de la liste des expéditeurs approuvés ne sont jamais traités comme indésirables. Un domaine (@example.org) ne couvre pas ses sous-domaines."
+
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
 msgid "Email the people of this meeting"
@@ -7208,6 +7238,12 @@ msgid "GnuPG is installed but didn't answer ({why}): OpenPGP signing will work o
 msgstr "GnuPG est installé mais n'a pas répondu ({why}) : la signature OpenPGP ne fonctionnera qu'avec une clé importée ici."
 
 #. interface
+#: apps/mailcraft/src/signing.rs
+#, fuzzy
+msgid "GnuPG isn't installed"
+msgstr "GnuPG n’est pas installé"
+
+#. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
 msgid "GnuPG isn't installed: OpenPGP signing will work only with a key imported here."
@@ -7432,6 +7468,12 @@ msgstr "Groupe"
 #, fuzzy
 msgid "Group {n} of {total}"
 msgstr "Groupe {n} sur {total}"
+
+#. interface
+#: crates/ui-egui/src/reminder_dialog.rs
+#, fuzzy
+msgid "HH:MM"
+msgstr "HH:MM"
 
 #. command label, interface, ribbon
 #: crates/engine/src/cmd/format.rs crates/ui-egui/src/ribbon.rs crates/ui-egui/src/signatures.rs
@@ -9611,6 +9653,12 @@ msgid "Mail, accounts and sign-ins on this phone"
 msgstr "Courrier, comptes et connexions sur ce téléphone"
 
 #. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "Mail, calendar and contact files"
+msgstr "Courrier, calendriers et contacts"
+
+#. interface
 #: crates/ui-egui/src/dialogs.rs
 #, fuzzy
 msgid "Mail, calendar, people and tasks, written from scratch in Rust."
@@ -9800,6 +9848,12 @@ msgstr "MailCraft conserve le fichier, toujours protégé par sa phrase secrète
 #, fuzzy
 msgid "MailCraft keeps this account's rules on this computer: the rule runs while MailCraft is open."
 msgstr "MailCraft conserve les règles de ce compte sur cet ordinateur : la règle s'exécute tant que MailCraft est ouvert."
+
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "MailCraft mailbox"
+msgstr "Boîte aux lettres MailCraft"
 
 #. what a command says
 #: crates/model/src/mailbox.rs crates/model/src/mailbox_bulk.rs
@@ -10274,7 +10328,7 @@ msgid "Message sent."
 msgstr "Message envoyé."
 
 #. interface, ribbon, ribbon location
-#: crates/engine/src/cmd/view.rs crates/engine/src/cmd/view/display.rs crates/ui-egui/src/folder_properties.rs crates/ui-egui/src/ribbon.rs
+#: apps/mailcraft/src/file_dialogs.rs crates/engine/src/cmd/view.rs crates/engine/src/cmd/view/display.rs crates/ui-egui/src/folder_properties.rs crates/ui-egui/src/ribbon.rs
 msgid "Messages"
 msgstr "Messages"
 
@@ -11804,6 +11858,12 @@ msgid "No program can write to this address."
 msgstr "Aucun programme ne peut écrire à cette adresse."
 
 #. interface
+#: apps/mailcraft/src/opened_files.rs
+#, fuzzy
+msgid "No program could be started to open the attachment: save it with Save As instead."
+msgstr "Impossible de lancer un programme pour ouvrir la pièce jointe. Utilisez « Enregistrer sous »."
+
+#. interface
 #: crates/ui-egui/src/recent_attachments.rs
 #, fuzzy
 msgid "No recent files"
@@ -13229,6 +13289,12 @@ msgid "OpenPGP key"
 msgstr "Clé OpenPGP"
 
 #. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "OpenPGP secret keys (.asc, .gpg, .key, .pgp)"
+msgstr "Clés secrètes OpenPGP (.asc, .gpg, .key, .pgp)"
+
+#. interface
 #: crates/ui-egui/src/open_shared.rs
 #, fuzzy
 msgid "Opened the calendar of {name}. It is listed under Shared Calendars, on this computer only."
@@ -13811,6 +13877,18 @@ msgstr "Taille de l'image"
 msgid "Pictures"
 msgstr "Images"
 
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "Pictures (PNG, JPEG, GIF)"
+msgstr "Images (PNG, JPEG, GIF)"
+
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "Pictures (PNG, JPEG, GIF, WebP)"
+msgstr "Images (PNG, JPEG, GIF, WebP)"
+
 #. android, interface
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/PicturesSettings.kt crates/ui-egui/src/reading/remote.rs
 #, fuzzy
@@ -14216,6 +14294,12 @@ msgstr "Clés publiques"
 #, fuzzy
 msgid "Public folder"
 msgstr "Dossier public"
+
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "Public keys (.cer, .crt, .der, .pem, .asc, .gpg, .pgp)"
+msgstr "Clés publiques (.cer, .crt, .der, .pem, .asc, .gpg, .pgp)"
 
 #. interface
 #: crates/ui-egui/src/security.rs
@@ -17539,6 +17623,12 @@ msgid "Signature file:"
 msgstr "Fichier de signature :"
 
 #. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "Signature files"
+msgstr "Fichiers de signature"
+
+#. interface
 #: crates/ui-egui/src/signature_files.rs
 #, fuzzy
 msgid "Signature files can only be configured by the owner in the desktop app."
@@ -18990,6 +19080,12 @@ msgstr "L'adresse du calendrier"
 #, fuzzy
 msgid "The approval didn't go through."
 msgstr "L'approbation n'a pas abouti."
+
+#. interface
+#: apps/mailcraft/src/opened_files.rs
+#, fuzzy
+msgid "The attachment couldn't be written to be opened: save it with Save As instead."
+msgstr "Impossible d’écrire la pièce jointe pour l’ouvrir. Utilisez « Enregistrer sous »."
 
 #. interface
 #: crates/ui-egui/src/attachment_preview.rs
@@ -23755,7 +23851,7 @@ msgid "Write your signature"
 msgstr "Rédigez votre signature"
 
 #. interface
-#: crates/ui-egui/src/forms.rs
+#: crates/ui-egui/src/forms.rs crates/ui-egui/src/reminder_dialog.rs
 msgid "YYYY-MM-DD"
 msgstr "AAAA-MM-JJ"
 

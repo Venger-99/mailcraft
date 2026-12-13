@@ -313,7 +313,7 @@ pub(crate) fn show(app: &mut MailApp, ctx: &egui::Context, anchor: Rect, button:
     let t = Tokens::get(ctx);
     let names: Vec<String> = app.session.mailbox.every_category().into_iter().map(|c| c.name).collect();
     let today = app.session.today();
-    let today_iso = today.iso();
+    let today_hint = crate::dates::date_for_edit(crate::i18n::current(), &today.iso());
     let week_start = app.session.prefs.week_start;
     let mut filters = app.ui.advanced_filters;
     let (mut search, mut clear, mut save, mut enter) = (false, false, false, false);
@@ -386,7 +386,7 @@ pub(crate) fn show(app: &mut MailApp, ctx: &egui::Context, anchor: Rect, button:
                         let side = ((field_w - 24.0) / 2.0 - button).max(60.0);
                         let one_line = side >= 100.0;
                         let mut day = |ui: &mut Ui, id: &str, text: &mut String, problem: Option<&str>, width: f32, name: &str| {
-                            let resp = field(ui, l, id, text, width, &today_iso, &mut enter);
+                            let resp = crate::dates::edit_date(text, |text| field(ui, l, id, text, width, &today_hint, &mut enter));
                             // (What is wrong is said in words under the two, for screen readers too.)
                             if problem.is_some() {
                                 ui.painter().rect_stroke(resp.rect, 4.0, Stroke::new(1.0, t.red), StrokeKind::Inside);
@@ -439,7 +439,8 @@ pub(crate) fn show(app: &mut MailApp, ctx: &egui::Context, anchor: Rect, button:
                 });
                 row(ui, label_w, tl!("Categories"), |ui, l| {
                     let mut options: Vec<(String, &str)> = vec![(String::new(), "")];
-                    options.extend(names.iter().map(|n| (n.clone(), n.as_str())));
+                    let labels: Vec<_> = names.iter().map(|name| crate::i18n::category_label(name)).collect();
+                    options.extend(names.iter().cloned().zip(labels.iter().map(String::as_str)));
                     // A category typed into the box that the mailbox doesn't list stays a choice.
                     let typed = panel.fields.category.clone();
                     let listed = listed(&names, &typed);

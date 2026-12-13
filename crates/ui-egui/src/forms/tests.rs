@@ -283,3 +283,20 @@ fn forms_lay_out_over_hostile_data() {
         }
     }
 }
+
+#[test]
+fn russian_category_editor_switches_labels_without_renaming_mailbox_data() {
+    use egui::accesskit::Role;
+    let _language = crate::i18n::RestoreLanguage::hold();
+    let mut h = dialog("categories", json!({}));
+    let original = h.state().session.mailbox.categories.clone();
+    for (lang, expected) in [("ru", "Красная категория"), ("en", "Red category")] {
+        h.state_mut().execute("ui.language", json!({"language": lang})).unwrap();
+        h.run_steps(5);
+        let field = h.get_all_by_role(Role::TextInput).find(|n| n.value().as_deref() == Some(expected)).unwrap();
+        field.focus();
+        h.run_steps(3);
+        press(&mut h, egui::Key::Tab);
+        assert_eq!(h.state().session.mailbox.categories, original);
+    }
+}

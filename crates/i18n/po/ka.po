@@ -340,6 +340,12 @@ msgid ".pst file ({format})"
 msgstr ".pst ფაილი ({format})"
 
 #. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid ".pst files"
+msgstr ".pst ფაილები"
+
+#. interface
 #: crates/ui-egui/src/ribbon.rs
 #, fuzzy
 msgid "1 Line"
@@ -1624,6 +1630,12 @@ msgstr "ყველა ანგარიში"
 #, fuzzy
 msgid "All day"
 msgstr "მთელი დღე"
+
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "All files"
+msgstr "ყველა ფაილი"
 
 #. android
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/SettingsModel.kt
@@ -3152,7 +3164,7 @@ msgid "Calendar and contacts need your permission: File › Info › Connect cal
 msgstr "კალენდარსა და კონტაქტებს თქვენი ნებართვა სჭირდება: ფაილი › ინფორმაცია › კალენდრისა და კონტაქტების დაკავშირება"
 
 #. interface
-#: crates/ui-egui/src/dav_settings.rs
+#: apps/mailcraft/src/file_dialogs.rs crates/ui-egui/src/dav_settings.rs
 #, fuzzy
 msgid "Calendars"
 msgstr "კალენდრები"
@@ -3514,6 +3526,12 @@ msgstr "ზეიმი"
 #, fuzzy
 msgid "Center"
 msgstr "ცენტრში გასწორება"
+
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "Certificate files (.p12, .pfx)"
+msgstr "სერტიფიკატები (.p12, .pfx)"
 
 #. interface
 #: crates/ui-egui/src/address_book.rs crates/ui-egui/src/forms.rs crates/ui-egui/src/security.rs
@@ -4397,7 +4415,7 @@ msgid "Contact Changes to Send"
 msgstr "კონტაქტების გასაგზავნი ცვლილებები"
 
 #. interface
-#: crates/ui-egui/src/address_book.rs crates/ui-egui/src/check_names.rs crates/ui-egui/src/dav_settings.rs crates/ui-egui/src/forms.rs crates/ui-egui/src/printing.rs
+#: apps/mailcraft/src/file_dialogs.rs crates/ui-egui/src/address_book.rs crates/ui-egui/src/check_names.rs crates/ui-egui/src/dav_settings.rs crates/ui-egui/src/forms.rs crates/ui-egui/src/printing.rs
 #, fuzzy
 msgid "Contacts"
 msgstr "კონტაქტები"
@@ -6178,6 +6196,18 @@ msgstr "ელფოსტის მისამართი (არასავ
 msgid "Email addresses, one per line"
 msgstr "ელფოსტის მისამართები, თითო სტრიქონზე"
 
+#. interface
+#: crates/ui-egui/src/forms/junk.rs
+#, fuzzy
+msgid "Email from addresses or domain names on your Blocked Senders list will go to Junk Email as it arrives. A domain (@example.org) is that domain only, not its subdomains."
+msgstr "დაბლოკილი გამომგზავნების სიაში არსებული მისამართებიდან ან დომენებიდან მიღებული წერილები პირდაპირ სპამში გადავა. დომენი (@example.org) ქვედომენებს არ მოიცავს."
+
+#. interface
+#: crates/ui-egui/src/forms/junk.rs
+#, fuzzy
+msgid "Email from addresses or domain names on your Safe Senders list will never be treated as junk email. A domain (@example.org) is that domain only, not its subdomains."
+msgstr "სანდო გამომგზავნების სიაში არსებული მისამართებიდან ან დომენებიდან მიღებული წერილები სპამად არ ჩაითვლება. დომენი (@example.org) ქვედომენებს არ მოიცავს."
+
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
 #, fuzzy
@@ -7635,6 +7665,12 @@ msgid "GnuPG is installed but didn't answer ({why}): OpenPGP signing will work o
 msgstr "GnuPG დაინსტალირებულია, მაგრამ არ უპასუხა ({why}): OpenPGP-ით ხელმოწერა იმუშავებს მხოლოდ აქ იმპორტირებული გასაღებით."
 
 #. interface
+#: apps/mailcraft/src/signing.rs
+#, fuzzy
+msgid "GnuPG isn't installed"
+msgstr "GnuPG დაყენებული არ არის"
+
+#. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
 msgid "GnuPG isn't installed: OpenPGP signing will work only with a key imported here."
@@ -7867,6 +7903,12 @@ msgstr "ჯგუფი"
 #, fuzzy
 msgid "Group {n} of {total}"
 msgstr "ჯგუფი {n} / {total}"
+
+#. interface
+#: crates/ui-egui/src/reminder_dialog.rs
+#, fuzzy
+msgid "HH:MM"
+msgstr "სს:წწ"
 
 #. command label, interface, ribbon
 #: crates/engine/src/cmd/format.rs crates/ui-egui/src/ribbon.rs crates/ui-egui/src/signatures.rs
@@ -10075,6 +10117,12 @@ msgid "Mail, accounts and sign-ins on this phone"
 msgstr "ფოსტა, ანგარიშები და შესვლები ამ ტელეფონზე"
 
 #. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "Mail, calendar and contact files"
+msgstr "ფოსტა, კალენდრები და კონტაქტები"
+
+#. interface
 #: crates/ui-egui/src/dialogs.rs
 #, fuzzy
 msgid "Mail, calendar, people and tasks, written from scratch in Rust."
@@ -10265,6 +10313,12 @@ msgstr "MailCraft ფაილს, ისევ საიდუმლო ფრ�
 #, fuzzy
 msgid "MailCraft keeps this account's rules on this computer: the rule runs while MailCraft is open."
 msgstr "MailCraft ამ ანგარიშის წესებს ამ კომპიუტერზე ინახავს: წესი მუშაობს, სანამ MailCraft ღიაა."
+
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "MailCraft mailbox"
+msgstr "MailCraft-ის საფოსტო ყუთი"
 
 #. what a command says
 #: crates/model/src/mailbox.rs crates/model/src/mailbox_bulk.rs
@@ -10749,7 +10803,7 @@ msgid "Message sent."
 msgstr "წერილი გაიგზავნა."
 
 #. interface, ribbon, ribbon location
-#: crates/engine/src/cmd/view.rs crates/engine/src/cmd/view/display.rs crates/ui-egui/src/folder_properties.rs crates/ui-egui/src/ribbon.rs
+#: apps/mailcraft/src/file_dialogs.rs crates/engine/src/cmd/view.rs crates/engine/src/cmd/view/display.rs crates/ui-egui/src/folder_properties.rs crates/ui-egui/src/ribbon.rs
 #, fuzzy
 msgid "Messages"
 msgstr "წერილები"
@@ -12309,6 +12363,12 @@ msgid "No program can write to this address."
 msgstr "ამ მისამართზე მიწერა არცერთ პროგრამას არ შეუძლია."
 
 #. interface
+#: apps/mailcraft/src/opened_files.rs
+#, fuzzy
+msgid "No program could be started to open the attachment: save it with Save As instead."
+msgstr "დანართის გასახსნელი პროგრამა ვერ გაეშვა. გამოიყენეთ „შენახვა როგორც“."
+
+#. interface
 #: crates/ui-egui/src/recent_attachments.rs
 #, fuzzy
 msgid "No recent files"
@@ -13743,6 +13803,12 @@ msgid "OpenPGP key"
 msgstr "OpenPGP გასაღები"
 
 #. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "OpenPGP secret keys (.asc, .gpg, .key, .pgp)"
+msgstr "OpenPGP-ის საიდუმლო გასაღებები (.asc, .gpg, .key, .pgp)"
+
+#. interface
 #: crates/ui-egui/src/open_shared.rs
 #, fuzzy
 msgid "Opened the calendar of {name}. It is listed under Shared Calendars, on this computer only."
@@ -14330,6 +14396,18 @@ msgstr "სურათის ზომა"
 msgid "Pictures"
 msgstr "სურათები"
 
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "Pictures (PNG, JPEG, GIF)"
+msgstr "სურათები (PNG, JPEG, GIF)"
+
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "Pictures (PNG, JPEG, GIF, WebP)"
+msgstr "სურათები (PNG, JPEG, GIF, WebP)"
+
 #. android, interface
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/PicturesSettings.kt crates/ui-egui/src/reading/remote.rs
 #, fuzzy
@@ -14747,6 +14825,12 @@ msgstr "საჯარო გასაღებები"
 #, fuzzy
 msgid "Public folder"
 msgstr "საჯარო საქაღალდე"
+
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "Public keys (.cer, .crt, .der, .pem, .asc, .gpg, .pgp)"
+msgstr "საჯარო გასაღებები (.cer, .crt, .der, .pem, .asc, .gpg, .pgp)"
 
 #. interface
 #: crates/ui-egui/src/security.rs
@@ -18130,6 +18214,12 @@ msgid "Signature file:"
 msgstr "ხელმოწერის ფაილი:"
 
 #. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "Signature files"
+msgstr "ხელმოწერის ფაილები"
+
+#. interface
 #: crates/ui-egui/src/signature_files.rs
 #, fuzzy
 msgid "Signature files can only be configured by the owner in the desktop app."
@@ -19598,6 +19688,12 @@ msgstr "კალენდრის მისამართი"
 #, fuzzy
 msgid "The approval didn't go through."
 msgstr "დამტკიცება ვერ შესრულდა."
+
+#. interface
+#: apps/mailcraft/src/opened_files.rs
+#, fuzzy
+msgid "The attachment couldn't be written to be opened: save it with Save As instead."
+msgstr "დანართის გასახსნელად ჩაწერა ვერ მოხერხდა. გამოიყენეთ „შენახვა როგორც“."
 
 #. interface
 #: crates/ui-egui/src/attachment_preview.rs
@@ -24401,7 +24497,7 @@ msgid "Write your signature"
 msgstr "დაწერეთ ხელმოწერა"
 
 #. interface
-#: crates/ui-egui/src/forms.rs
+#: crates/ui-egui/src/forms.rs crates/ui-egui/src/reminder_dialog.rs
 #, fuzzy
 msgid "YYYY-MM-DD"
 msgstr "წწწწ-თთ-დდ"

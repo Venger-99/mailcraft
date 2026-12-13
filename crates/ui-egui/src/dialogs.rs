@@ -2628,7 +2628,9 @@ pub fn show(app: &mut MailApp, ctx: &egui::Context) {
             let mut submit = false;
             let open = window(ctx, tl!("Go to Date"), 320.0, |ui| {
                 ui.label(tl!("Date (YYYY-MM-DD)"));
-                let resp = crate::text_menu::field(ui.add(egui::TextEdit::singleline(text).desired_width(f32::INFINITY)));
+                let resp = crate::text_menu::field(crate::dates::edit_date(text, |text| {
+                    ui.add(egui::TextEdit::singleline(text).desired_width(f32::INFINITY))
+                }));
                 if error.is_empty() {
                     crate::text_menu::hold(&resp);
                 }

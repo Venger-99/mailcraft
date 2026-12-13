@@ -111,7 +111,7 @@ fn group_label(group: Group, names: &[String]) -> String {
         Group::Favorites => tl!("Favorites").to_string(),
         Group::Letter(c) => c.to_string(),
         Group::Other => "#".to_string(),
-        Group::Categories(i) => names.get(i as usize).map_or_else(String::new, |n| one_line(n, 200)),
+        Group::Categories(i) => names.get(i as usize).map_or_else(String::new, |n| crate::i18n::category_label(&one_line(n, 200))),
         Group::NoCategory => tl!("No category").to_string(),
     }
 }
@@ -815,7 +815,7 @@ pub(crate) fn chips(app: &MailApp, ui: &mut Ui, account: Id, categories: &[Strin
     ui.horizontal_wrapped(|ui| {
         ui.spacing_mut().item_spacing = vec2(6.0, 4.0);
         for name in categories.iter().take(40) {
-            let shown = one_line(name, 40);
+            let shown = crate::i18n::category_label(&one_line(name, 40));
             let w = text_width(ui, &shown, regular(10.5)) + 12.0;
             let (r, _) = ui.allocate_exact_size(vec2(w, 18.0), Sense::hover());
             widgets::category_chip(ui, pos2(r.min.x, r.center().y), &shown, crate::theme::c32(app.session.mailbox.category_color_of(account, name)));

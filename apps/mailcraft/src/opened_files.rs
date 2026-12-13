@@ -74,7 +74,7 @@ pub(crate) fn refusal(name: &str, e: &std::io::Error) -> String {
         std::io::ErrorKind::Unsupported => mailcraft_ui_egui::no_kind_teller_text(),
         _ => {
             log::warn!("couldn't open an attachment with the system's program ({why:?})");
-            "No program could be started to open the attachment: save it with Save As instead.".to_string()
+            mailcraft_ui_egui::tl!("No program could be started to open the attachment: save it with Save As instead.").to_string()
         }
     }
 }
@@ -105,7 +105,7 @@ impl Opened {
         }
         let failed = |e: std::io::Error| {
             log::warn!("couldn't write an attachment to open it ({:?})", e.kind());
-            "The attachment couldn't be written to be opened: save it with Save As instead.".to_string()
+            mailcraft_ui_egui::tl!("The attachment couldn't be written to be opened: save it with Save As instead.").to_string()
         };
         let run = self.run_folder().map_err(failed)?;
         let n = self.count.fetch_add(1, Ordering::Relaxed).saturating_add(1);

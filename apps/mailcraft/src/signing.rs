@@ -475,7 +475,7 @@ pub(crate) fn gpg() -> Result<crate::own_keys::gnupg::Gpg, String> {
     use mailcraft_ui_egui::own_keys::Gnupg;
     crate::own_keys::gnupg::find().map_err(|state| match state {
         Gnupg::NotWorking(why) => why,
-        _ => "GnuPG isn't installed".to_string(),
+        _ => mailcraft_ui_egui::tl!("GnuPG isn't installed").to_string(),
     })
 }
 

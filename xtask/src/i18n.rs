@@ -213,8 +213,9 @@ fn gather(root: &Path) -> Result<Texts, String> {
             hosts_say(toks, file, &consts, &mut texts);
         }
     }
-    // The optional desktop GOA host reports repair instructions in the interface language.
+    // Native desktop dialogs and errors use the same markers as the window. GOA uses said!.
     for (file, toks) in sources(root, "apps/mailcraft/src")? {
+        literals(&toks, &file, &BTreeMap::new(), &BTreeMap::new(), &mut texts);
         if file.ends_with("/gnome_accounts.rs") {
             hosts_say(&toks, &file, &BTreeMap::new(), &mut texts);
         }

@@ -519,16 +519,18 @@ pub(crate) mod kit {
             resp
         }
 
-        /// A date typed as `YYYY-MM-DD`, outlined in red while the text isn't a date. An empty
+        /// A date stored as `YYYY-MM-DD`, outlined in red while the text isn't a date. An empty
         /// field is wrong only when `required`.
         pub fn date_text(&mut self, ui: &mut Ui, key: impl Hash + Debug, text: &mut String, required: bool) -> Response {
-            let resp = ui.add(
-                egui::TextEdit::singleline(text)
-                    .id(field_id(key))
-                    .desired_width(100.0)
-                    .char_limit(10)
-                    .hint_text(egui::RichText::new(tl!("YYYY-MM-DD")).size(10.5)),
-            );
+            let resp = crate::dates::edit_date(text, |text| {
+                ui.add(
+                    egui::TextEdit::singleline(text)
+                        .id(field_id(key))
+                        .desired_width(100.0)
+                        .char_limit(10)
+                        .hint_text(egui::RichText::new(tl!("YYYY-MM-DD")).size(10.5)),
+                )
+            });
             let resp = crate::text_menu::field(resp);
             self.field(&resp);
             if !date_ok(text, required) {
@@ -830,7 +832,7 @@ pub(crate) mod kit {
             ui.spacing_mut().item_spacing = vec2(6.0, 6.0);
             for (name, color) in chips {
                 let on = chosen.iter().any(|c| mailcraft_model::sync::same_category(c, &name));
-                if chip(ui, &name, on, color) {
+                if chip(ui, &crate::i18n::category_label(&name), on, color) {
                     toggle_chip(chosen, &name);
                 }
             }
@@ -3021,7 +3023,10 @@ mod event {
                                     Tokens::get(ui.ctx()).on_swatch,
                                 );
                             }
-                            if ui.add(egui::Button::new(kit::shown(name, 60)).selected(on).min_size(vec2(170.0, 0.0))).clicked() {
+                            if ui
+                                .add(egui::Button::new(crate::i18n::category_label(&kit::shown(name, 60))).selected(on).min_size(vec2(170.0, 0.0)))
+                                .clicked()
+                            {
                                 self.categories.retain(|c| !mailcraft_model::sync::same_category(c, name));
                                 if !on {
                                     self.categories.push(name.clone());
@@ -3185,7 +3190,7 @@ mod event {
                         let mut off = None;
                         for name in self.categories.iter().take(100) {
                             let color = s.mailbox.category_of(self.category_account(s), name).map_or(t.text_disabled, |c| c32(c.color));
-                            if chip(ui, &kit::shown(name, 60), true, color) {
+                            if chip(ui, &crate::i18n::category_label(&kit::shown(name, 60)), true, color) {
                                 off = Some(name.clone());
                             }
                         }
@@ -4468,7 +4473,7 @@ mod categories {
                             }
                             let mut text = match &self.editing {
                                 Some((name, text)) if *name == c.name => text.clone(),
-                                _ => c.name.clone(),
+                                _ => crate::i18n::category_label(&c.name),
                             };
                             let width = (ui.available_width() - 44.0).max(40.0);
                             let resp = ui.add(egui::TextEdit::singleline(&mut text).id(field_id(("category", i))).desired_width(width));
@@ -4480,6 +4485,7 @@ mod categories {
                             if crate::text_menu::left(&resp)
                                 && let Some((from, to)) = self.editing.take_if(|e| e.0 == c.name)
                                 && to.trim() != from
+                                && to.trim() != crate::i18n::category_label(&from)
                             {
                                 run = Some(("category.rename", self.on_list(json!({"from": from, "to": to}))));
                             }
@@ -5103,7 +5109,8 @@ pub(crate) mod rules {
                 }
             }
             When::Category => {
-                let current = if c.category.is_empty() { tl!("Choose a category").to_string() } else { shown(&c.category, 200) };
+                let current =
+                    if c.category.is_empty() { tl!("Choose a category").to_string() } else { crate::i18n::category_label(&shown(&c.category, 200)) };
                 egui::ComboBox::from_id_salt((part, "category", i)).width(width).selected_text(current).truncate().show_ui(ui, |ui| {
                     for name in categories {
                         if ui
@@ -5256,7 +5263,10 @@ pub(crate) mod rules {
             Condition::SizeBetween { min, max } => fmt(tl!("size is {min} KB to {max} KB"), &[("min", &min.to_string()), ("max", &max.to_string())]),
             Condition::MeetingRequest => tl!("is a meeting invitation or update").to_string(),
             Condition::AutomaticReply => tl!("is an automatic reply").to_string(),
-            Condition::Category(c) => one(tl!("category is {words}"), c),
+            Condition::Category(names) => {
+                let labels: Vec<_> = names.iter().map(|name| crate::i18n::category_label(name)).collect();
+                one(tl!("category is {words}"), &labels)
+            }
             Condition::Flagged => tl!("is flagged").to_string(),
             Condition::ReceivedBetween { from, to } => {
                 let day = |d: &mailcraft_time::Date| crate::dates::medium(*d);
@@ -5275,7 +5285,9 @@ pub(crate) mod rules {
         match a {
             Action::MoveTo(_) => tl!("move it to a folder").to_string(),
             Action::CopyTo(_) => tl!("copy it to a folder").to_string(),
-            Action::Categorize(c) => crate::i18n::fmt(tl!("categorize it as {category}"), &[("category", &mailcraft_model::said(c))]),
+            Action::Categorize(c) => {
+                crate::i18n::fmt(tl!("categorize it as {category}"), &[("category", &mailcraft_model::said(&crate::i18n::category_label(c)))])
+            }
             Action::Flag => tl!("flag it").to_string(),
             Action::MarkRead => tl!("mark it as read").to_string(),
             Action::SetImportance(i) => {
@@ -6159,10 +6171,20 @@ pub(crate) mod rules {
                             });
                         }
                         Do::Categorize => {
-                            let current = if a.category.is_empty() { tl!("Choose a category").to_string() } else { shown(&a.category, 200) };
+                            let current = if a.category.is_empty() {
+                                tl!("Choose a category").to_string()
+                            } else {
+                                crate::i18n::category_label(&shown(&a.category, 200))
+                            };
                             egui::ComboBox::from_id_salt(("do_category", i)).width(width).selected_text(current).truncate().show_ui(ui, |ui| {
                                 for name in categories {
-                                    if ui.selectable_label(mailcraft_model::sync::same_category(name, &a.category), shown(name, 200)).clicked() {
+                                    if ui
+                                        .selectable_label(
+                                            mailcraft_model::sync::same_category(name, &a.category),
+                                            crate::i18n::category_label(&shown(name, 200)),
+                                        )
+                                        .clicked()
+                                    {
                                         a.category = name.clone();
                                     }
                                 }

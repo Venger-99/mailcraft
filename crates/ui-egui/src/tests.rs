@@ -2548,3 +2548,16 @@ fn renaming_a_signature_keeps_the_name_and_lets_go_of_the_keyboard() {
     assert!(m.signature("Mine at workx").is_some() && m.signature("Mine at work").is_none(), "the click away lost the name");
     assert!(harness.ctx.memory(|m| m.focused()).is_none(), "the field kept the keyboard after a click away");
 }
+
+#[test]
+fn russian_date_fields_keep_the_command_date_in_iso() {
+    use crate::dates::{date_for_edit, date_from_edit};
+    use crate::i18n::Lang::{English, Russian};
+    assert_eq!(date_for_edit(Russian, "2024-02-29"), "29.02.2024");
+    assert_eq!(date_from_edit(Russian, "29.02.2024"), "2024-02-29");
+    for partial in ["", "29.02.", "29.02.2023", "текст", "2024-02-29"] {
+        assert_eq!(date_from_edit(Russian, partial), partial);
+    }
+    assert_eq!(date_for_edit(English, "2024-02-29"), "2024-02-29");
+    assert_eq!(date_from_edit(English, "29.02.2024"), "29.02.2024");
+}

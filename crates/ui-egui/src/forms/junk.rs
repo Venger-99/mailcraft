@@ -41,13 +41,17 @@ impl Default for JunkForm {
 }
 
 /// What a page says it is for.
-fn about(page: JunkList) -> &'static str {
+pub(super) fn about(page: JunkList) -> &'static str {
     match page {
         JunkList::Safe => {
-            "Email from addresses or domain names on your Safe Senders list will never be treated as junk email. A domain (@example.org) is that domain only, not its subdomains."
+            tl_later!(
+                "Email from addresses or domain names on your Safe Senders list will never be treated as junk email. A domain (@example.org) is that domain only, not its subdomains."
+            )
         }
         JunkList::Blocked => {
-            "Email from addresses or domain names on your Blocked Senders list will go to Junk Email as it arrives. A domain (@example.org) is that domain only, not its subdomains."
+            tl_later!(
+                "Email from addresses or domain names on your Blocked Senders list will go to Junk Email as it arrives. A domain (@example.org) is that domain only, not its subdomains."
+            )
         }
     }
 }
@@ -88,11 +92,13 @@ impl JunkForm {
     /// The pages as tabs side by side.
     fn tabs(&mut self, ui: &mut Ui) {
         let t = Tokens::get(ui.ctx());
-        ui.horizontal(|ui| {
+        ui.horizontal_wrapped(|ui| {
             ui.spacing_mut().item_spacing.x = 0.0;
             let pages = [JunkList::Safe, JunkList::Blocked];
             for (i, page) in pages.into_iter().enumerate() {
-                let (r, resp) = ui.allocate_exact_size(vec2(140.0, ROW_H + 2.0), Sense::click());
+                let label = tl!(title(page));
+                let width = ui.painter().layout_no_wrap(label.to_string(), regular(12.5), t.text).size().x + 20.0;
+                let (r, resp) = ui.allocate_exact_size(vec2(width.max(140.0), ROW_H + 2.0), Sense::click());
                 let on = self.page == page;
                 let (left, right) = (if i == 0 { 4 } else { 0 }, if i + 1 == pages.len() { 4 } else { 0 });
                 let corners = CornerRadius { nw: left, sw: left, ne: right, se: right };
@@ -104,7 +110,7 @@ impl JunkForm {
                     t.input
                 };
                 ui.painter().rect(r, corners, fill, Stroke::new(1.0, if on { t.accent } else { t.input_border }), StrokeKind::Inside);
-                ui.painter().text(r.center(), Align2::CENTER_CENTER, tl!(title(page)), regular(12.5), if on { t.text } else { t.text_dim });
+                ui.painter().text(r.center(), Align2::CENTER_CENTER, label, regular(12.5), if on { t.text } else { t.text_dim });
                 if resp.clicked() && !on {
                     self.page = page;
                     self.selected = None;

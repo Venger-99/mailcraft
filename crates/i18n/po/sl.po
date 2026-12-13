@@ -346,6 +346,12 @@ msgid ".pst file ({format})"
 msgstr "datoteka .pst ({format})"
 
 #. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid ".pst files"
+msgstr "Datoteke .pst"
+
+#. interface
 #: crates/ui-egui/src/ribbon.rs
 #, fuzzy
 msgid "1 Line"
@@ -1630,6 +1636,12 @@ msgstr "Vsi računi"
 #, fuzzy
 msgid "All day"
 msgstr "Ves dan"
+
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "All files"
+msgstr "Vse datoteke"
 
 #. android
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/SettingsModel.kt
@@ -3164,7 +3176,7 @@ msgid "Calendar and contacts need your permission: File › Info › Connect cal
 msgstr "Koledar in stiki potrebujejo vaše dovoljenje: Datoteka › Informacije › Poveži koledar in stike"
 
 #. interface
-#: crates/ui-egui/src/dav_settings.rs
+#: apps/mailcraft/src/file_dialogs.rs crates/ui-egui/src/dav_settings.rs
 #, fuzzy
 msgid "Calendars"
 msgstr "Koledarji"
@@ -3526,6 +3538,12 @@ msgstr "Praznuj"
 #, fuzzy
 msgid "Center"
 msgstr "Na sredino"
+
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "Certificate files (.p12, .pfx)"
+msgstr "Potrdila (.p12, .pfx)"
 
 #. interface
 #: crates/ui-egui/src/address_book.rs crates/ui-egui/src/forms.rs crates/ui-egui/src/security.rs
@@ -4409,7 +4427,7 @@ msgid "Contact Changes to Send"
 msgstr "Spremembe stikov za pošiljanje"
 
 #. interface
-#: crates/ui-egui/src/address_book.rs crates/ui-egui/src/check_names.rs crates/ui-egui/src/dav_settings.rs crates/ui-egui/src/forms.rs crates/ui-egui/src/printing.rs
+#: apps/mailcraft/src/file_dialogs.rs crates/ui-egui/src/address_book.rs crates/ui-egui/src/check_names.rs crates/ui-egui/src/dav_settings.rs crates/ui-egui/src/forms.rs crates/ui-egui/src/printing.rs
 #, fuzzy
 msgid "Contacts"
 msgstr "Stiki"
@@ -6196,6 +6214,18 @@ msgstr "E-poštni naslov (neobvezno)"
 msgid "Email addresses, one per line"
 msgstr "E-poštni naslovi, po eden v vrstici"
 
+#. interface
+#: crates/ui-egui/src/forms/junk.rs
+#, fuzzy
+msgid "Email from addresses or domain names on your Blocked Senders list will go to Junk Email as it arrives. A domain (@example.org) is that domain only, not its subdomains."
+msgstr "Pošta z naslovov ali domen blokiranih pošiljateljev gre takoj med neželeno pošto. Domena (@example.org) ne vključuje poddomen."
+
+#. interface
+#: crates/ui-egui/src/forms/junk.rs
+#, fuzzy
+msgid "Email from addresses or domain names on your Safe Senders list will never be treated as junk email. A domain (@example.org) is that domain only, not its subdomains."
+msgstr "Pošta z naslovov ali domen varnih pošiljateljev se nikoli ne šteje za neželeno. Domena (@example.org) ne vključuje poddomen."
+
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
 #, fuzzy
@@ -7677,6 +7707,12 @@ msgid "GnuPG is installed but didn't answer ({why}): OpenPGP signing will work o
 msgstr "GnuPG je nameščen, a ni odgovoril ({why}): podpisovanje OpenPGP bo delovalo samo s ključem, uvoženim tukaj."
 
 #. interface
+#: apps/mailcraft/src/signing.rs
+#, fuzzy
+msgid "GnuPG isn't installed"
+msgstr "GnuPG ni nameščen"
+
+#. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
 msgid "GnuPG isn't installed: OpenPGP signing will work only with a key imported here."
@@ -7909,6 +7945,12 @@ msgstr "Skupina"
 #, fuzzy
 msgid "Group {n} of {total}"
 msgstr "Skupina {n} od {total}"
+
+#. interface
+#: crates/ui-egui/src/reminder_dialog.rs
+#, fuzzy
+msgid "HH:MM"
+msgstr "UU:MM"
 
 #. command label, interface, ribbon
 #: crates/engine/src/cmd/format.rs crates/ui-egui/src/ribbon.rs crates/ui-egui/src/signatures.rs
@@ -10121,6 +10163,12 @@ msgid "Mail, accounts and sign-ins on this phone"
 msgstr "Pošta, računi in prijave na tem telefonu"
 
 #. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "Mail, calendar and contact files"
+msgstr "Pošta, koledarji in stiki"
+
+#. interface
 #: crates/ui-egui/src/dialogs.rs
 #, fuzzy
 msgid "Mail, calendar, people and tasks, written from scratch in Rust."
@@ -10311,6 +10359,12 @@ msgstr "MailCraft hrani datoteko, še vedno zaščiteno z geslom, v sistemski sh
 #, fuzzy
 msgid "MailCraft keeps this account's rules on this computer: the rule runs while MailCraft is open."
 msgstr "MailCraft hrani pravila tega računa na tem računalniku: pravilo teče, dokler je MailCraft odprt."
+
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "MailCraft mailbox"
+msgstr "Nabiralnik MailCraft"
 
 #. what a command says
 #: crates/model/src/mailbox.rs crates/model/src/mailbox_bulk.rs
@@ -10799,7 +10853,7 @@ msgid "Message sent."
 msgstr "Sporočilo je poslano."
 
 #. interface, ribbon, ribbon location
-#: crates/engine/src/cmd/view.rs crates/engine/src/cmd/view/display.rs crates/ui-egui/src/folder_properties.rs crates/ui-egui/src/ribbon.rs
+#: apps/mailcraft/src/file_dialogs.rs crates/engine/src/cmd/view.rs crates/engine/src/cmd/view/display.rs crates/ui-egui/src/folder_properties.rs crates/ui-egui/src/ribbon.rs
 #, fuzzy
 msgid "Messages"
 msgstr "Sporočila"
@@ -12361,6 +12415,12 @@ msgid "No program can write to this address."
 msgstr "Noben program ne more pisati na ta naslov."
 
 #. interface
+#: apps/mailcraft/src/opened_files.rs
+#, fuzzy
+msgid "No program could be started to open the attachment: save it with Save As instead."
+msgstr "Programa za odpiranje priloge ni mogoče zagnati. Uporabite Shrani kot."
+
+#. interface
 #: crates/ui-egui/src/recent_attachments.rs
 #, fuzzy
 msgid "No recent files"
@@ -13797,6 +13857,12 @@ msgid "OpenPGP key"
 msgstr "Ključ OpenPGP"
 
 #. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "OpenPGP secret keys (.asc, .gpg, .key, .pgp)"
+msgstr "Zasebni ključi OpenPGP (.asc, .gpg, .key, .pgp)"
+
+#. interface
 #: crates/ui-egui/src/open_shared.rs
 #, fuzzy
 msgid "Opened the calendar of {name}. It is listed under Shared Calendars, on this computer only."
@@ -14384,6 +14450,18 @@ msgstr "Velikost slike"
 msgid "Pictures"
 msgstr "Slike"
 
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "Pictures (PNG, JPEG, GIF)"
+msgstr "Slike (PNG, JPEG, GIF)"
+
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "Pictures (PNG, JPEG, GIF, WebP)"
+msgstr "Slike (PNG, JPEG, GIF, WebP)"
+
 #. android, interface
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/PicturesSettings.kt crates/ui-egui/src/reading/remote.rs
 #, fuzzy
@@ -14803,6 +14881,12 @@ msgstr "Javni ključi"
 #, fuzzy
 msgid "Public folder"
 msgstr "Javna mapa"
+
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "Public keys (.cer, .crt, .der, .pem, .asc, .gpg, .pgp)"
+msgstr "Javni ključi (.cer, .crt, .der, .pem, .asc, .gpg, .pgp)"
 
 #. interface
 #: crates/ui-egui/src/security.rs
@@ -18200,6 +18284,12 @@ msgid "Signature file:"
 msgstr "Datoteka podpisa:"
 
 #. interface
+#: apps/mailcraft/src/file_dialogs.rs
+#, fuzzy
+msgid "Signature files"
+msgstr "Datoteke s podpisom"
+
+#. interface
 #: crates/ui-egui/src/signature_files.rs
 #, fuzzy
 msgid "Signature files can only be configured by the owner in the desktop app."
@@ -19668,6 +19758,12 @@ msgstr "Naslov koledarja"
 #, fuzzy
 msgid "The approval didn't go through."
 msgstr "Odobritev ni uspela."
+
+#. interface
+#: apps/mailcraft/src/opened_files.rs
+#, fuzzy
+msgid "The attachment couldn't be written to be opened: save it with Save As instead."
+msgstr "Priloge ni mogoče zapisati za odpiranje. Uporabite Shrani kot."
 
 #. interface
 #: crates/ui-egui/src/attachment_preview.rs
@@ -24524,7 +24620,7 @@ msgid "Write your signature"
 msgstr "Napišite svoj podpis"
 
 #. interface
-#: crates/ui-egui/src/forms.rs
+#: crates/ui-egui/src/forms.rs crates/ui-egui/src/reminder_dialog.rs
 #, fuzzy
 msgid "YYYY-MM-DD"
 msgstr "YYYY-MM-DD"

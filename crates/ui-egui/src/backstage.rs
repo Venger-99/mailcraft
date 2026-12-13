@@ -26,7 +26,11 @@ pub fn show(app: &mut MailApp, ui: &mut Ui) {
     // column, where the accent only marks the page in view.
     let (column, ink) = (t.backstage_column, t.backstage_ink);
     let nav = if crate::rtl::is_rtl() { egui::Panel::right("backstage_nav") } else { egui::Panel::left("backstage_nav") };
-    nav.exact_size(210.0).resizable(false).show_separator_line(false).frame(egui::Frame::NONE.fill(column)).show(ui, |ui| {
+    let width = PAGES
+        .iter()
+        .map(|(_, label, _)| ui.painter().layout_no_wrap(tl!(label).to_string(), semibold(13.0), ink).size().x + 68.0)
+        .fold(210.0_f32, f32::max);
+    nav.exact_size(width.min(320.0)).resizable(false).show_separator_line(false).frame(egui::Frame::NONE.fill(column)).show(ui, |ui| {
         ui.spacing_mut().item_spacing = vec2(0.0, 2.0);
         ui.add_space(top + 10.0);
         // Back to the mailbox.

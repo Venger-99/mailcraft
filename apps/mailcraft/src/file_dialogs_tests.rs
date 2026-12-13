@@ -33,3 +33,12 @@ fn signature_picker_uses_the_platforms_home_directory() {
     assert_eq!(signature_home(None, None, false), None);
     assert_eq!(signature_home(Some("".into()), None, false), None);
 }
+
+#[test]
+fn russian_filters_keep_file_extensions_and_import_order() {
+    use mailcraft_ui_egui::i18n::Lang;
+    let filters = filter_list("import", false);
+    let labels: Vec<_> = filters.iter().map(|(name, _)| Lang::Russian.t(name)).collect();
+    assert_eq!(labels, ["Все файлы", "Почта, календари и контакты", "Сообщения", "Календари", "Контакты"]);
+    assert_eq!(filters[1].1, ["eml", "mbox", "mbx", "ics", "ical", "vcf", "vcard"]);
+}

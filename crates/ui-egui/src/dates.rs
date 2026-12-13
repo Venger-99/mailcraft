@@ -155,6 +155,46 @@ pub fn duration(minutes: i64) -> String {
     date::duration(&dated(), minutes)
 }
 
+/// Only the editor uses the regional spelling. Commands, calendar selection and saved values stay ISO.
+pub(crate) fn date_for_edit(language: Lang, value: &str) -> String {
+    if language == Lang::Russian
+        && value.len() == 10
+        && let Some(d) = Date::parse_iso(value)
+    {
+        return date::numeric(&language, day(d));
+    }
+    value.to_owned()
+}
+
+/// Leave incomplete or invalid input intact for the field's normal validation and correction.
+pub(crate) fn date_from_edit(language: Lang, value: &str) -> String {
+    if language == Lang::Russian
+        && value.len() == 10
+        && let Some((day, rest)) = value.split_once('.')
+        && let Some((month, year)) = rest.split_once('.')
+        && day.len() == 2
+        && month.len() == 2
+        && year.len() == 4
+        && let Some(date) = Date::parse_iso(&format!("{year}-{month}-{day}"))
+    {
+        return date.iso();
+    }
+    value.to_owned()
+}
+
+pub(crate) fn edit_date(value: &mut String, show: impl FnOnce(&mut String) -> egui::Response) -> egui::Response {
+    let language = current();
+    if language != Lang::Russian {
+        return show(value);
+    }
+    let mut field = date_for_edit(language, value);
+    let response = show(&mut field);
+    if response.changed() {
+        *value = date_from_edit(language, &field);
+    }
+    response
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;

@@ -75,3 +75,14 @@ fn the_dialog_lays_out_with_long_lists_in_both_themes() {
         assert_eq!(h.state().dialog.as_ref().map(crate::dialogs::Dialog::name), Some("junkOptions"));
     }
 }
+
+#[test]
+fn russian_junk_pages_explain_both_lists_and_the_domain_limit() {
+    let lang = crate::i18n::Lang::Russian;
+    for (page, wording) in [(JunkList::Safe, "не считаются нежелательными"), (JunkList::Blocked, "Нежелательная почта")]
+    {
+        let message = lang.t(super::junk::about(page));
+        assert!(message.contains(wording), "{message}");
+        assert!(message.contains("@example.org") && message.contains("поддомены"), "{message}");
+    }
+}

@@ -16,11 +16,14 @@ fn a_rule_in_russian() {
     let start = d(2026, 10, 13);
     let say = |r: Recurrence| r.describe_in(ru, start);
     assert_eq!(say(Recurrence::every(Freq::Daily)), "Каждый день");
-    assert_eq!(say(Recurrence { interval: 2, ..Recurrence::every(Freq::Daily) }), "Каждые 2 дня");
-    assert_eq!(say(Recurrence { interval: 21, ..Recurrence::every(Freq::Daily) }), "Каждый 21 день");
+    assert_eq!(say(Recurrence { interval: 2, ..Recurrence::every(Freq::Daily) }), "Раз в 2 дня");
+    assert_eq!(say(Recurrence { interval: 21, ..Recurrence::every(Freq::Daily) }), "Раз в 21 день");
+    for (interval, expected) in [(11, "Раз в 11 дней"), (22, "Раз в 22 дня"), (25, "Раз в 25 дней")] {
+        assert_eq!(say(Recurrence { interval, ..Recurrence::every(Freq::Daily) }), expected);
+    }
     assert_eq!(
         say(Recurrence { interval: 2, by_day: vec![Weekday::Wed, Weekday::Mon], ..Recurrence::every(Freq::Weekly) }),
-        "Каждые 2 недели по понедельникам, по средам"
+        "Раз в 2 недели по понедельникам, по средам"
     );
     assert_eq!(say(Recurrence { count: Some(10), ..Recurrence::every(Freq::Weekly) }), "Каждую неделю по вторникам, 10 раз");
     assert_eq!(say(Recurrence { nth: Some(2), ..Recurrence::every(Freq::Monthly) }), "Каждый месяц во второй вторник");

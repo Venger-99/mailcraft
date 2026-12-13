@@ -346,6 +346,11 @@ msgid ".pst file ({format})"
 msgstr "Файл .pst ({format})"
 
 #. interface
+#: apps/mailcraft/src/file_dialogs.rs
+msgid ".pst files"
+msgstr "Файлы .pst"
+
+#. interface
 #: crates/ui-egui/src/ribbon.rs
 #, fuzzy
 msgid "1 Line"
@@ -833,9 +838,8 @@ msgstr "Часть этого ключа — RSA (возможно, подклю
 
 #. interface
 #: crates/ui-egui/src/reading/remote.rs
-#, fuzzy
 msgid "A picture couldn't be downloaded."
-msgstr "Не удалось скачать изображение."
+msgstr "Не удалось загрузить изображение."
 
 #. android, interface
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/PicturesSettings.kt crates/ui-egui/src/reading/remote.rs
@@ -1105,9 +1109,8 @@ msgstr ""
 
 #. command label, interface, ribbon location
 #: crates/engine/src/cmd/account.rs crates/engine/src/cmd/encrypting.rs crates/engine/src/cmd/senders.rs crates/ui-egui/src/account_setup.rs
-#, fuzzy
 msgid "Account Settings"
-msgstr "Настройка учётных записей"
+msgstr "Настройки учётных записей"
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -1163,7 +1166,6 @@ msgstr ""
 
 #. command label, interface
 #: crates/engine/src/cmd/account.rs crates/ui-egui/src/account_setup.rs crates/ui-egui/src/backstage.rs
-#, fuzzy
 msgid "Add Account"
 msgstr "Добавить учётную запись"
 
@@ -1175,7 +1177,6 @@ msgstr "Добавить календарь"
 
 #. command label, interface
 #: crates/engine/src/cmd/followup.rs crates/ui-egui/src/dialogs.rs crates/ui-egui/src/reminder_dialog.rs
-#, fuzzy
 msgid "Add Reminder"
 msgstr "Добавить напоминание"
 
@@ -1401,7 +1402,6 @@ msgstr "Добавить в список надёжных или заблоки�
 
 #. command label, interface
 #: crates/engine/src/cmd/tasks.rs crates/ui-egui/src/mail_view.rs crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid "Add to Tasks"
 msgstr "Добавить в задачи"
 
@@ -1631,6 +1631,11 @@ msgstr "Все учётные записи"
 msgid "All day"
 msgstr "Весь день"
 
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+msgid "All files"
+msgstr "Все файлы"
+
 #. android
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/SettingsModel.kt
 #, fuzzy
@@ -1741,9 +1746,8 @@ msgstr "А также Hotmail, Live и MSN"
 
 #. command label
 #: crates/ui-egui/src/lib.rs
-#, fuzzy
 msgid "Always Download Pictures from Sender"
-msgstr "Всегда скачивать изображения от отправителя"
+msgstr "Всегда загружать изображения от этого отправителя"
 
 #. command label
 #: crates/engine/src/cmd/rules.rs
@@ -1765,7 +1769,6 @@ msgstr "Всегда добавлять цифровую подпись к со�
 
 #. interface
 #: crates/ui-egui/src/reading/remote.rs
-#, fuzzy
 msgid "Always download pictures from everybody whose address ends this way. Remembered in the settings; File › Options lists the domains and takes them off again."
 msgstr "Всегда скачивать изображения от всех, чей адрес заканчивается так. Запоминается в настройках; в разделе «Файл › Параметры» есть список доменов, там их можно убрать."
 
@@ -2263,7 +2266,6 @@ msgstr "Морская волна"
 
 #. android, command label, interface, name, ribbon
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/MailListModel.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/NoticeButtons.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/ReadingToolbar.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/RowActionsSheet.kt crates/engine/src/cmd/mail.rs crates/model/src/mailbox.rs crates/ui-egui/src/mail_view.rs crates/ui-egui/src/ribbon.rs crates/ui-egui/src/swipe.rs
-#, fuzzy
 msgid "Archive"
 msgstr "Архивировать"
 
@@ -2345,15 +2347,13 @@ msgstr "Спрашивать перед удалением беседы"
 
 #. interface
 #: crates/ui-egui/src/reading/remote.rs
-#, fuzzy
 msgid "Ask before downloading pictures from this domain's senders again"
-msgstr "Снова спрашивать перед скачиванием изображений от отправителей из этого домена"
+msgstr "Снова запрашивать разрешение на загрузку изображений из этого домена"
 
 #. interface
 #: crates/ui-egui/src/reading/remote.rs
-#, fuzzy
 msgid "Ask before downloading this sender's pictures again"
-msgstr "Снова спрашивать перед скачиванием изображений от этого отправителя"
+msgstr "Снова запрашивать разрешение на загрузку изображений от этого отправителя"
 
 #. interface
 #: crates/ui-egui/src/attachment_preview.rs
@@ -2559,7 +2559,6 @@ msgstr ""
 
 #. command label
 #: crates/engine/src/cmd/compose.rs crates/ui-egui/src/lib.rs
-#, fuzzy
 msgid "Attach File"
 msgstr "Вложить файл"
 
@@ -2616,7 +2615,6 @@ msgstr "Параметры вложения {name}"
 
 #. android, interface, name, ribbon location
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/SettingsScreen.kt crates/engine/src/cmd/mail.rs crates/engine/src/session.rs crates/ui-egui/src/advanced_search.rs crates/ui-egui/src/lib.rs crates/ui-egui/src/mail_view/columns.rs
-#, fuzzy
 msgid "Attachments"
 msgstr "Вложения"
 
@@ -2886,7 +2884,6 @@ msgstr "Основной текст"
 
 #. android, interface, ribbon
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/ComposerScreen.kt crates/ui-egui/src/compose.rs crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid "Bcc"
 msgstr "Скрытая копия"
 
@@ -2946,7 +2943,6 @@ msgstr "Заблокировать отправителя"
 
 #. interface
 #: crates/ui-egui/src/forms/junk.rs
-#, fuzzy
 msgid "Blocked Senders"
 msgstr "Заблокированные отправители"
 
@@ -2958,7 +2954,6 @@ msgstr "Синий"
 
 #. interface
 #: crates/ui-egui/src/i18n.rs
-#, fuzzy
 msgid "Blue category"
 msgstr "Синяя категория"
 
@@ -3054,7 +3049,6 @@ msgstr "До"
 
 #. interface
 #: crates/ui-egui/src/mail_view.rs
-#, fuzzy
 msgid "By Attachments"
 msgstr "По вложениям"
 
@@ -3066,7 +3060,6 @@ msgstr "По категориям"
 
 #. interface
 #: crates/ui-egui/src/mail_view.rs
-#, fuzzy
 msgid "By Date"
 msgstr "По дате"
 
@@ -3102,7 +3095,6 @@ msgstr "По теме"
 
 #. android, command label, interface, name, ribbon, ribbon location, what a command says
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/CalendarEditor.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/Navigation.kt crates/engine/src/cmd/calendar.rs crates/engine/src/cmd/calendar/selection.rs crates/engine/src/cmd/calendar/share.rs crates/engine/src/cmd/calendar_settings.rs crates/engine/src/cmd/view.rs crates/engine/src/session.rs crates/ui-egui/src/backstage.rs crates/ui-egui/src/calendar_view.rs crates/ui-egui/src/forms.rs crates/ui-egui/src/lib.rs crates/ui-egui/src/printing.rs crates/ui-egui/src/reading/invitation.rs crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid "Calendar"
 msgstr "Календарь"
 
@@ -3161,7 +3153,7 @@ msgid "Calendar and contacts need your permission: File › Info › Connect cal
 msgstr "Для календаря и контактов нужно ваше разрешение: Файл › Сведения › Подключить календарь и контакты"
 
 #. interface
-#: crates/ui-egui/src/dav_settings.rs
+#: apps/mailcraft/src/file_dialogs.rs crates/ui-egui/src/dav_settings.rs
 #, fuzzy
 msgid "Calendars"
 msgstr "Календари"
@@ -3334,7 +3326,6 @@ msgstr "Отменить отправку"
 
 #. command label
 #: crates/ui-egui/src/lib.rs
-#, fuzzy
 msgid "Cancel Send/Receive"
 msgstr "Отменить отправку и получение"
 
@@ -3490,7 +3481,6 @@ msgstr "Изменения категорий для отправки"
 
 #. android, interface, ribbon
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/ComposerScreen.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/MessageHeader.kt crates/ui-egui/src/advanced_search.rs crates/ui-egui/src/compose.rs crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid "Cc"
 msgstr "Копия"
 
@@ -3523,6 +3513,11 @@ msgstr "Праздновать"
 #, fuzzy
 msgid "Center"
 msgstr "По центру"
+
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+msgid "Certificate files (.p12, .pfx)"
+msgstr "Сертификаты (.p12, .pfx)"
 
 #. interface
 #: crates/ui-egui/src/address_book.rs crates/ui-egui/src/forms.rs crates/ui-egui/src/security.rs
@@ -3900,7 +3895,6 @@ msgstr "Выбрать файл подписи"
 
 #. interface
 #: crates/ui-egui/src/forms.rs
-#, fuzzy
 msgid "Choose a category"
 msgstr "Выберите категорию"
 
@@ -4038,9 +4032,8 @@ msgstr "Очистить всё форматирование"
 
 #. command label
 #: crates/ui-egui/src/lib.rs
-#, fuzzy
 msgid "Clear Downloaded Pictures"
-msgstr "Очистить скачанные изображения"
+msgstr "Удалить загруженные изображения"
 
 #. command label, interface
 #: crates/engine/src/cmd/mail.rs crates/ui-egui/src/mail_view.rs crates/ui-egui/src/ribbon.rs crates/ui-egui/src/tasks_view.rs
@@ -4407,8 +4400,7 @@ msgid "Contact Changes to Send"
 msgstr "Изменения контактов к отправке"
 
 #. interface
-#: crates/ui-egui/src/address_book.rs crates/ui-egui/src/check_names.rs crates/ui-egui/src/dav_settings.rs crates/ui-egui/src/forms.rs crates/ui-egui/src/printing.rs
-#, fuzzy
+#: apps/mailcraft/src/file_dialogs.rs crates/ui-egui/src/address_book.rs crates/ui-egui/src/check_names.rs crates/ui-egui/src/dav_settings.rs crates/ui-egui/src/forms.rs crates/ui-egui/src/printing.rs
 msgid "Contacts"
 msgstr "Контакты"
 
@@ -4988,7 +4980,6 @@ msgstr "Данные на этом компьютере"
 
 #. interface, name
 #: crates/engine/src/session.rs crates/ui-egui/src/mail_view/columns.rs crates/ui-egui/src/reminder_dialog.rs crates/ui-egui/src/send_later.rs
-#, fuzzy
 msgid "Date"
 msgstr "Дата"
 
@@ -5004,15 +4995,13 @@ msgstr ""
 
 #. command label
 #: crates/engine/src/cmd/writing_tools.rs
-#, fuzzy
 msgid "Date & Time"
 msgstr "Дата и время"
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
-#, fuzzy
 msgid "Date (YYYY-MM-DD)"
-msgstr "Дата (ГГГГ-ММ-ДД)"
+msgstr "Дата (ДД.ММ.ГГГГ)"
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
@@ -5209,9 +5198,8 @@ msgstr "Удалить мою копию"
 
 #. command label, interface, ribbon
 #: crates/engine/src/cmd/mail.rs crates/ui-egui/src/dialogs.rs crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid "Delete Permanently"
-msgstr "Удалить без возможности восстановления"
+msgstr "Удалить безвозвратно"
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
@@ -5317,7 +5305,6 @@ msgstr "Удалить эту задачу?"
 
 #. name
 #: crates/model/src/mailbox.rs
-#, fuzzy
 msgid "Deleted Items"
 msgstr "Удалённые"
 
@@ -5503,7 +5490,6 @@ msgstr "Закрыть все"
 
 #. command label
 #: crates/engine/src/cmd/followup.rs crates/ui-egui/src/lib.rs
-#, fuzzy
 msgid "Dismiss Reminder"
 msgstr "Закрыть напоминание"
 
@@ -5704,33 +5690,28 @@ msgstr "Загружать сообщения полностью"
 
 #. command label
 #: crates/ui-egui/src/lib.rs
-#, fuzzy
 msgid "Download Pictures"
-msgstr "Скачать изображения"
+msgstr "Загрузить изображения"
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
-#, fuzzy
 msgid "Download Pictures from Contacts"
-msgstr "Скачивать изображения в почте от контактов"
+msgstr "Загружать изображения в письмах от контактов"
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
-#, fuzzy
 msgid "Download Pictures in All Mail"
-msgstr "Скачивать изображения во всей почте"
+msgstr "Загружать изображения во всех письмах"
 
 #. command label
 #: crates/ui-egui/src/lib.rs
-#, fuzzy
 msgid "Download Pictures in Mail Automatically"
-msgstr "Автоматически скачивать изображения в почте"
+msgstr "Автоматически загружать изображения в письмах"
 
 #. command label
 #: crates/ui-egui/src/lib.rs
-#, fuzzy
 msgid "Download Pictures in Mail from Contacts"
-msgstr "Скачивать изображения в почте от контактов"
+msgstr "Загружать изображения в письмах от контактов"
 
 #. command label
 #: crates/engine/src/cmd/zimbra_mail.rs
@@ -5770,21 +5751,18 @@ msgstr "Загружать сообщения полностью:"
 
 #. android, interface
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/PicturesBanner.kt crates/ui-egui/src/reading/remote.rs
-#, fuzzy
 msgid "Download pictures"
 msgstr "Загрузить изображения"
 
 #. interface
 #: crates/ui-egui/src/reading/remote.rs
-#, fuzzy
 msgid "Download pictures in all mail"
-msgstr "Скачивать изображения во всех письмах"
+msgstr "Загружать изображения во всех письмах"
 
 #. interface
 #: crates/ui-egui/src/reading/remote.rs
-#, fuzzy
 msgid "Download pictures in every message without asking, except in Junk E-mail. It asks first; File › Options turns it off again."
-msgstr "Скачивать изображения в каждом сообщении без вопросов, кроме папки «Нежелательная почта». Сначала будет запрос; выключить можно в разделе «Файл › Параметры»."
+msgstr "Загружать изображения в каждом сообщении без вопросов, кроме папки «Нежелательная почта». Сначала будет запрос; выключить можно в разделе «Файл › Параметры»."
 
 #. android, interface
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/PicturesSettings.kt crates/ui-egui/src/reading/remote.rs
@@ -5794,9 +5772,8 @@ msgstr "Автоматически загружать изображения в 
 
 #. interface
 #: crates/ui-egui/src/reading/remote.rs
-#, fuzzy
 msgid "Download pictures in mail from people in my contacts"
-msgstr "Скачивать изображения в письмах от людей из моих контактов"
+msgstr "Загружать изображения в письмах от моих контактов"
 
 #. command label, interface
 #: crates/ui-egui/src/backstage.rs crates/ui-egui/src/lib.rs
@@ -5824,9 +5801,8 @@ msgstr "Загружаются автоматически"
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
-#, fuzzy
 msgid "Downloaded pictures and opened attachments can't be told apart by account: File › Info › Remove MailCraft's data from this computer clears them."
-msgstr "Скачанные изображения и открытые вложения нельзя разделить по учётным записям: их удаляет команда Файл › Сведения › Удалить данные MailCraft с этого компьютера."
+msgstr "Загруженные изображения и открытые вложения нельзя разделить по учётным записям: их удаляет команда Файл › Сведения › Удалить данные MailCraft с этого компьютера."
 
 #. interface
 #: crates/ui-egui/src/attachment_open.rs crates/ui-egui/src/files.rs
@@ -5851,9 +5827,8 @@ msgstr[2] "Скачано {n} вложений"
 
 #. interface
 #: crates/ui-egui/src/reading/remote.rs
-#, fuzzy
 msgid "Downloading pictures…"
-msgstr "Скачивание изображений…"
+msgstr "Загрузка изображений…"
 
 #. interface
 #: crates/ui-egui/src/address_book.rs
@@ -5917,7 +5892,6 @@ msgstr "Черновик сохранён."
 
 #. android, name
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/Shell.kt crates/model/src/mailbox.rs
-#, fuzzy
 msgid "Drafts"
 msgstr "Черновики"
 
@@ -6190,6 +6164,16 @@ msgstr "Адрес электронной почты (необязательно
 #, fuzzy
 msgid "Email addresses, one per line"
 msgstr "Адреса электронной почты, по одному в строке"
+
+#. interface
+#: crates/ui-egui/src/forms/junk.rs
+msgid "Email from addresses or domain names on your Blocked Senders list will go to Junk Email as it arrives. A domain (@example.org) is that domain only, not its subdomains."
+msgstr "Письма с адресов и доменов из списка заблокированных отправителей сразу попадают в папку «Нежелательная почта». Если указан домен (@example.org), правило не распространяется на его поддомены."
+
+#. interface
+#: crates/ui-egui/src/forms/junk.rs
+msgid "Email from addresses or domain names on your Safe Senders list will never be treated as junk email. A domain (@example.org) is that domain only, not its subdomains."
+msgstr "Письма с адресов и доменов из списка надёжных отправителей не считаются нежелательными. Если указан домен (@example.org), правило не распространяется на его поддомены."
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
@@ -6721,7 +6705,6 @@ msgstr "Из этих контактов осталось меньше двух,
 
 #. command label, interface, name, ribbon location
 #: crates/engine/src/cmd/account.rs crates/engine/src/cmd/auto_replies.rs crates/engine/src/cmd/calendar/invitation.rs crates/engine/src/cmd/calendar_extra.rs crates/engine/src/cmd/calendar_opened.rs crates/engine/src/cmd/calendar_settings.rs crates/engine/src/cmd/calendar_subscribed.rs crates/engine/src/cmd/dav_account.rs crates/engine/src/cmd/device_limits.rs crates/engine/src/cmd/encrypting.rs crates/engine/src/cmd/file.rs crates/engine/src/cmd/folder.rs crates/engine/src/cmd/graph_switch.rs crates/engine/src/cmd/help.rs crates/engine/src/cmd/keys.rs crates/engine/src/cmd/offline.rs crates/engine/src/cmd/senders.rs crates/engine/src/cmd/shared.rs crates/engine/src/cmd/signature.rs crates/engine/src/cmd/signing.rs crates/engine/src/cmd/tasks_remote.rs crates/engine/src/cmd/zones.rs crates/ui-egui/src/lib.rs crates/ui-egui/src/menubar.rs crates/ui-egui/src/signatures.rs
-#, fuzzy
 msgid "File"
 msgstr "Файл"
 
@@ -6757,7 +6740,6 @@ msgstr "Такие файлы могут содержать макросы, ко
 
 #. android, ribbon
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/MailListBar.kt crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid "Filter"
 msgstr "Фильтр"
 
@@ -6779,7 +6761,6 @@ msgstr "Фильтр сообщений"
 
 #. command label, ribbon
 #: crates/engine/src/cmd/view.rs crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid "Filter Tasks"
 msgstr "Фильтр задач"
 
@@ -6917,7 +6898,6 @@ msgstr "Перед сменой способа входа сохраните с�
 
 #. android, interface, name
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/MailListModel.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/MailRowView.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/NoticeButtons.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/ReadingToolbar.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/RowActionsSheet.kt crates/engine/src/session.rs crates/ui-egui/src/forms.rs crates/ui-egui/src/mail_view/columns.rs crates/ui-egui/src/swipe.rs
-#, fuzzy
 msgid "Flag"
 msgstr "Флажок"
 
@@ -7223,13 +7203,11 @@ msgstr "Форумы"
 
 #. android, command label, interface, name, ribbon
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/Reply.kt crates/engine/src/cmd/calendar/meeting.rs crates/engine/src/cmd/compose.rs crates/engine/src/cmd/view.rs crates/ui-egui/src/compose.rs crates/ui-egui/src/forms.rs crates/ui-egui/src/mail_view.rs crates/ui-egui/src/meeting_dialogs.rs crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid "Forward"
 msgstr "Переслать"
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid ""
 "Forward\n"
 "Contact"
@@ -7239,7 +7217,6 @@ msgstr ""
 
 #. command label
 #: crates/engine/src/cmd/people.rs
-#, fuzzy
 msgid "Forward Contact"
 msgstr "Переслать контакт"
 
@@ -7251,7 +7228,6 @@ msgstr "Переслать этот экземпляр…"
 
 #. command label, interface, ribbon
 #: crates/engine/src/cmd/compose.rs crates/ui-egui/src/mail_view.rs crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid "Forward as Attachment"
 msgstr "Переслать как вложение"
 
@@ -7266,7 +7242,6 @@ msgstr[2] "Переслано {n} людям"
 
 #. interface
 #: crates/ui-egui/src/calendar_view.rs
-#, fuzzy
 msgid "Forward…"
 msgstr "Переслать…"
 
@@ -7323,7 +7298,6 @@ msgstr "пятница"
 
 #. android, interface, name
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/ComposerScreen.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/MessageHeader.kt crates/engine/src/session.rs crates/ui-egui/src/advanced_search.rs crates/ui-egui/src/compose.rs crates/ui-egui/src/forms.rs crates/ui-egui/src/mail_view/columns.rs crates/ui-egui/src/meeting_dialogs/share.rs
-#, fuzzy
 msgid "From"
 msgstr "От"
 
@@ -7389,7 +7363,6 @@ msgstr "От {sender}"
 
 #. interface, what a command says
 #: crates/engine/src/cmd/compose.rs crates/ui-egui/src/printing.rs
-#, fuzzy
 msgid "From:"
 msgstr "От:"
 
@@ -7629,21 +7602,19 @@ msgstr "Ярлык Gmail: {label}"
 
 #. what a command says
 #: crates/engine/src/cmd/account.rs
-#, fuzzy
 msgid "Gmail refused to move {n} message between its categories; it is asked again at the next run"
 msgid_plural "Gmail refused to move {n} messages between its categories; they are asked again at the next run"
-msgstr[0] "Gmail отказался переместить {n} сообщение между своими категориями; запрос будет повторён при следующем запуске"
-msgstr[1] "Gmail отказался переместить {n} сообщения между своими категориями; запрос будет повторён при следующем запуске"
-msgstr[2] "Gmail отказался переместить {n} сообщений между своими категориями; запрос будет повторён при следующем запуске"
+msgstr[0] "Gmail не разрешил переместить {n} сообщение между категориями. При следующей синхронизации MailCraft повторит попытку."
+msgstr[1] "Gmail не разрешил переместить {n} сообщения между категориями. При следующей синхронизации MailCraft повторит попытку."
+msgstr[2] "Gmail не разрешил переместить {n} сообщений между категориями. При следующей синхронизации MailCraft повторит попытку."
 
 #. what a command says
 #: crates/engine/src/cmd/account.rs
-#, fuzzy
 msgid "Gmail wouldn't move {n} message; it stays where Gmail has it"
 msgid_plural "Gmail wouldn't move {n} messages; they stay where Gmail has them"
-msgstr[0] "Gmail не переместил {n} сообщение; оно остаётся там, где его держит Gmail"
-msgstr[1] "Gmail не переместил {n} сообщения; они остаются там, где их держит Gmail"
-msgstr[2] "Gmail не переместил {n} сообщений; они остаются там, где их держит Gmail"
+msgstr[0] "Gmail не переместил {n} сообщение. Оно осталось на прежнем месте."
+msgstr[1] "Gmail не переместил {n} сообщения. Они остались на прежнем месте."
+msgstr[2] "Gmail не переместил {n} сообщений. Они остались на прежнем месте."
 
 #. interface
 #: crates/ui-egui/src/security.rs
@@ -7656,6 +7627,11 @@ msgstr "GnuPG"
 #, fuzzy
 msgid "GnuPG is installed but didn't answer ({why}): OpenPGP signing will work only with a key imported here."
 msgstr "GnuPG установлен, но не ответил ({why}): подписывать через OpenPGP можно будет только ключом, импортированным здесь."
+
+#. interface
+#: apps/mailcraft/src/signing.rs
+msgid "GnuPG isn't installed"
+msgstr "GnuPG не установлен"
 
 #. interface
 #: crates/ui-egui/src/security.rs
@@ -7695,7 +7671,6 @@ msgstr "Вернуться к версии {version}"
 
 #. command label, interface, ribbon
 #: crates/engine/src/cmd/view.rs crates/ui-egui/src/dialogs.rs crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid "Go to Date"
 msgstr "Перейти к дате"
 
@@ -7869,7 +7844,6 @@ msgstr "Зелёный"
 
 #. interface
 #: crates/ui-egui/src/i18n.rs
-#, fuzzy
 msgid "Green category"
 msgstr "Зелёная категория"
 
@@ -7891,6 +7865,11 @@ msgstr "Группа"
 msgid "Group {n} of {total}"
 msgstr "Группа {n} из {total}"
 
+#. interface
+#: crates/ui-egui/src/reminder_dialog.rs
+msgid "HH:MM"
+msgstr "ЧЧ:ММ"
+
 #. command label, interface, ribbon
 #: crates/engine/src/cmd/format.rs crates/ui-egui/src/ribbon.rs crates/ui-egui/src/signatures.rs
 #, fuzzy
@@ -7905,19 +7884,16 @@ msgstr "Подпись в HTML"
 
 #. name
 #: crates/engine/src/session.rs
-#, fuzzy
 msgid "Has Attachments"
 msgstr "С вложениями"
 
 #. name
 #: crates/ui-egui/src/forms.rs
-#, fuzzy
 msgid "Has an attachment"
 msgstr "Есть вложение"
 
 #. android
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/MailListModel.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/MailRowParts.kt
-#, fuzzy
 msgid "Has attachments"
 msgstr "С вложениями"
 
@@ -8007,7 +7983,6 @@ msgstr ""
 
 #. command label, interface, name, ribbon, ribbon location
 #: crates/engine/src/cmd/help.rs crates/ui-egui/src/lib.rs crates/ui-egui/src/menubar.rs crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid "Help"
 msgstr "Справка"
 
@@ -8139,7 +8114,6 @@ msgstr "Задерживать неотправленную почту"
 
 #. interface, ribbon location
 #: crates/engine/src/cmd/calendar.rs crates/engine/src/cmd/calendar/share.rs crates/engine/src/cmd/calendar_extra.rs crates/engine/src/cmd/calendar_settings.rs crates/engine/src/cmd/calendar_subscribed.rs crates/engine/src/cmd/category.rs crates/engine/src/cmd/compose.rs crates/engine/src/cmd/contacts_move.rs crates/engine/src/cmd/followup.rs crates/engine/src/cmd/gmail_move.rs crates/engine/src/cmd/junk.rs crates/engine/src/cmd/mail.rs crates/engine/src/cmd/people.rs crates/engine/src/cmd/people_merge.rs crates/engine/src/cmd/react.rs crates/engine/src/cmd/rules.rs crates/engine/src/cmd/snooze.rs crates/engine/src/cmd/tasks.rs crates/engine/src/cmd/view.rs crates/ui-egui/src/forms.rs
-#, fuzzy
 msgid "Home"
 msgstr "Главная"
 
@@ -8676,7 +8650,6 @@ msgstr "В {place}"
 
 #. android, name
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/TodayScreen.kt crates/model/src/mailbox.rs crates/model/src/sync/progress.rs
-#, fuzzy
 msgid "Inbox"
 msgstr "Входящие"
 
@@ -8826,9 +8799,8 @@ msgstr "В список дел на этом компьютере. Никому 
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
-#, fuzzy
 msgid "Invented mail, meetings, people and tasks to try things on"
-msgstr "Вымышленные письма, собрания, люди и задачи, чтобы всё попробовать"
+msgstr "Примеры писем, собраний, контактов и задач для знакомства с MailCraft"
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
@@ -8976,9 +8948,8 @@ msgstr "Теперь оно назначено на {when}."
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
-#, fuzzy
 msgid "It is on this device only: nothing is sent to or fetched from a server."
-msgstr "Он есть только на этом устройстве: ничего не отправляется на сервер и не загружается с него."
+msgstr "Почтовый ящик хранится только на этом устройстве. Обмена данными с сервером нет."
 
 #. interface
 #: crates/ui-egui/src/dialogs.rs
@@ -9207,25 +9178,21 @@ msgstr "июня"
 
 #. android, interface, ribbon, ribbon location
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/MailListModel.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/NoticeButtons.kt crates/engine/src/cmd/junk.rs crates/ui-egui/src/mail_view.rs crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid "Junk"
 msgstr "Нежелательная почта"
 
 #. command label, interface
 #: crates/engine/src/cmd/junk.rs crates/ui-egui/src/forms.rs
-#, fuzzy
 msgid "Junk E-mail Options"
 msgstr "Параметры нежелательной почты"
 
 #. interface
 #: crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid "Junk E-mail Options…"
 msgstr "Параметры нежелательной почты…"
 
 #. name
 #: crates/model/src/mailbox.rs
-#, fuzzy
 msgid "Junk Email"
 msgstr "Нежелательная почта"
 
@@ -9249,9 +9216,8 @@ msgstr "Оставить оба"
 
 #. command label
 #: crates/ui-egui/src/lib.rs
-#, fuzzy
 msgid "Keep Downloaded Pictures on This Computer"
-msgstr "Хранить скачанные изображения на этом компьютере"
+msgstr "Хранить загруженные изображения на этом компьютере"
 
 #. command label
 #: crates/engine/src/cmd/device_limits.rs
@@ -9297,9 +9263,8 @@ msgstr "Оставить данные"
 
 #. interface
 #: crates/ui-egui/src/reading/remote.rs
-#, fuzzy
 msgid "Keep downloaded pictures on this computer"
-msgstr "Хранить скачанные изображения на этом компьютере"
+msgstr "Хранить загруженные изображения на этом компьютере"
 
 #. command label, interface
 #: crates/ui-egui/src/lib.rs crates/ui-egui/src/server_sync.rs
@@ -9951,7 +9916,6 @@ msgstr "Создано в другой программе или в интерн
 
 #. android, command label, interface, name, ribbon location
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/MainActivity.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/Navigation.kt crates/engine/src/cmd/compose.rs crates/engine/src/cmd/graph_send.rs crates/engine/src/cmd/mail.rs crates/engine/src/cmd/send_later.rs crates/engine/src/cmd/view.rs crates/engine/src/session.rs crates/ui-egui/src/backstage.rs crates/ui-egui/src/lib.rs crates/ui-egui/src/start_view.rs
-#, fuzzy
 msgid "Mail"
 msgstr "Почта"
 
@@ -10100,22 +10064,24 @@ msgid "Mail, accounts and sign-ins on this phone"
 msgstr "Почта, учётные записи и входы на этом телефоне"
 
 #. interface
+#: apps/mailcraft/src/file_dialogs.rs
+msgid "Mail, calendar and contact files"
+msgstr "Почта, календари и контакты"
+
+#. interface
 #: crates/ui-egui/src/dialogs.rs
-#, fuzzy
 msgid "Mail, calendar, people and tasks, written from scratch in Rust."
-msgstr "Почта, календарь, люди и задачи, написанные с нуля на Rust."
+msgstr "Почта, календарь, контакты и задачи. Приложение написано с нуля на Rust."
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
-#, fuzzy
 msgid "Mail, calendar, people and tasks, written from scratch in Rust. It runs natively on macOS, Windows, Linux and BSD, and in the browser."
-msgstr "Почта, календарь, люди и задачи — написано с нуля на Rust. Работает нативно в macOS, Windows, Linux и BSD, а также в браузере."
+msgstr "Почта, календарь, контакты и задачи — написано с нуля на Rust. Работает нативно в macOS, Windows, Linux и BSD, а также в браузере."
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
-#, fuzzy
 msgid "Mail, or the module that was open when MailCraft was closed: Mail, Calendar, People or Tasks."
-msgstr "Почта или раздел, открытый при закрытии MailCraft: Почта, Календарь, Люди или Задачи."
+msgstr "При запуске открывать почту или последний раздел MailCraft («Почта», «Календарь», «Контакты» или «Задачи»)."
 
 #. interface
 #: crates/ui-egui/src/graph_switch.rs
@@ -10290,6 +10256,11 @@ msgstr "MailCraft хранит файл, по-прежнему защищённ�
 #, fuzzy
 msgid "MailCraft keeps this account's rules on this computer: the rule runs while MailCraft is open."
 msgstr "MailCraft хранит правила этой учётной записи на этом компьютере: правило работает, пока открыт MailCraft."
+
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+msgid "MailCraft mailbox"
+msgstr "Почтовый ящик MailCraft"
 
 #. what a command says
 #: crates/model/src/mailbox.rs crates/model/src/mailbox_bulk.rs
@@ -10622,13 +10593,11 @@ msgstr "Помечать сообщение как прочитанное при
 
 #. command label, interface
 #: crates/engine/src/cmd/mail.rs crates/ui-egui/src/mail_view.rs
-#, fuzzy
 msgid "Mark as Read"
 msgstr "Пометить как прочитанное"
 
 #. command label, interface
 #: crates/engine/src/cmd/mail.rs crates/ui-egui/src/mail_view.rs
-#, fuzzy
 msgid "Mark as Unread"
 msgstr "Пометить как непрочитанное"
 
@@ -10676,7 +10645,6 @@ msgstr "мая"
 
 #. command label, interface, ribbon, ribbon location
 #: crates/engine/src/cmd/calendar.rs crates/engine/src/cmd/calendar/invitation.rs crates/engine/src/cmd/calendar/meeting.rs crates/engine/src/cmd/calendar/share.rs crates/engine/src/cmd/people.rs crates/ui-egui/src/forms.rs crates/ui-egui/src/lib.rs crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid "Meeting"
 msgstr "Собрание"
 
@@ -10776,7 +10744,7 @@ msgid "Message sent."
 msgstr "Сообщение отправлено."
 
 #. interface, ribbon, ribbon location
-#: crates/engine/src/cmd/view.rs crates/engine/src/cmd/view/display.rs crates/ui-egui/src/folder_properties.rs crates/ui-egui/src/ribbon.rs
+#: apps/mailcraft/src/file_dialogs.rs crates/engine/src/cmd/view.rs crates/engine/src/cmd/view/display.rs crates/ui-egui/src/folder_properties.rs crates/ui-egui/src/ribbon.rs
 #, fuzzy
 msgid "Messages"
 msgstr "Сообщения"
@@ -11474,7 +11442,6 @@ msgstr "Мои календари"
 
 #. interface
 #: crates/ui-egui/src/tasks_view.rs
-#, fuzzy
 msgid "My Tasks"
 msgstr "Мои задачи"
 
@@ -11670,7 +11637,6 @@ msgstr "Создать"
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid ""
 "New\n"
 "Appointment"
@@ -11680,7 +11646,6 @@ msgstr ""
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid ""
 "New\n"
 "Contact"
@@ -11690,7 +11655,6 @@ msgstr ""
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid ""
 "New\n"
 "Email"
@@ -11720,7 +11684,6 @@ msgstr ""
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid ""
 "New\n"
 "Meeting"
@@ -11730,7 +11693,6 @@ msgstr ""
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid ""
 "New\n"
 "Task"
@@ -11764,7 +11726,6 @@ msgstr "Создать контакт"
 
 #. command label
 #: crates/engine/src/cmd/compose.rs
-#, fuzzy
 msgid "New Email"
 msgstr "Создать сообщение"
 
@@ -11942,7 +11903,6 @@ msgstr "Следующая страница"
 
 #. interface, name, ribbon
 #: crates/ui-egui/src/forms.rs crates/ui-egui/src/ribbon.rs crates/ui-egui/src/tasks_view.rs
-#, fuzzy
 msgid "Next Week"
 msgstr "На следующей неделе"
 
@@ -11960,7 +11920,6 @@ msgstr "Следующее сообщение"
 
 #. interface
 #: crates/ui-egui/src/forms.rs
-#, fuzzy
 msgid "Next week"
 msgstr "На следующей неделе"
 
@@ -11984,7 +11943,6 @@ msgstr "Нет цвета"
 
 #. interface, name, ribbon
 #: crates/ui-egui/src/forms.rs crates/ui-egui/src/ribbon.rs crates/ui-egui/src/tasks_view.rs
-#, fuzzy
 msgid "No Date"
 msgstr "Без даты"
 
@@ -12008,7 +11966,6 @@ msgstr "Сохранённых открытых ключей пока нет."
 
 #. interface
 #: crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid "No Reminder"
 msgstr "Без напоминания"
 
@@ -12206,9 +12163,8 @@ msgstr "Ни один день не подходит под этот шабло�
 
 #. interface
 #: crates/ui-egui/src/reading/remote.rs
-#, fuzzy
 msgid "No downloaded pictures are kept on this computer."
-msgstr "Скачанные изображения на этом компьютере не хранятся."
+msgstr "Загруженные изображения не сохраняются на этом компьютере."
 
 #. android
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/PicturesSettings.kt
@@ -12337,6 +12293,11 @@ msgid "No program can write to this address."
 msgstr "Нет программы, которая может написать на этот адрес."
 
 #. interface
+#: apps/mailcraft/src/opened_files.rs
+msgid "No program could be started to open the attachment: save it with Save As instead."
+msgstr "Не удалось запустить программу для открытия вложения. Воспользуйтесь командой «Сохранить как»."
+
+#. interface
 #: crates/ui-egui/src/recent_attachments.rs
 #, fuzzy
 msgid "No recent files"
@@ -12350,7 +12311,6 @@ msgstr "Недавних запросов нет"
 
 #. android
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/CalendarMapping.kt
-#, fuzzy
 msgid "No reminder"
 msgstr "Без напоминания"
 
@@ -12812,7 +12772,6 @@ msgstr "Не проверен"
 
 #. android, interface, ribbon location
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/CalendarEditor.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/PersonEditor.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/TaskEditorScreen.kt crates/engine/src/cmd/notes.rs crates/ui-egui/src/forms.rs crates/ui-egui/src/merge_contacts.rs crates/ui-egui/src/nav.rs crates/ui-egui/src/people_view.rs crates/ui-egui/src/printing.rs crates/ui-egui/src/tasks_view.rs
-#, fuzzy
 msgid "Notes"
 msgstr "Заметки"
 
@@ -13226,9 +13185,8 @@ msgstr "На этом компьютере. Отдельных представ�
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs crates/ui-egui/src/backstage.rs
-#, fuzzy
 msgid "On this device only: no mail server"
-msgstr "Только на этом устройстве: без почтового сервера"
+msgstr "Локальный ящик без почтового сервера"
 
 #. android
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/PeopleScreen.kt
@@ -13430,12 +13388,11 @@ msgstr "Показаны только первые {n}: введите боль�
 
 #. interface
 #: crates/ui-egui/src/printing.rs
-#, fuzzy
 msgid "Only the first {n} page is printed: the rest is left out"
 msgid_plural "Only the first {n} pages are printed: the rest is left out"
-msgstr[0] "Печатается только первая {n} страница: остальные пропущены"
-msgstr[1] "Печатаются только первые {n} страницы: остальные пропущены"
-msgstr[2] "Печатаются только первые {n} страниц: остальные пропущены"
+msgstr[0] "Число страниц, отправленных на печать с начала документа: {n}. Остальные пропущены."
+msgstr[1] "Число страниц, отправленных на печать с начала документа: {n}. Остальные пропущены."
+msgstr[2] "Число страниц, отправленных на печать с начала документа: {n}. Остальные пропущены."
 
 #. interface
 #: crates/ui-egui/src/meeting_dialogs.rs
@@ -13521,7 +13478,6 @@ msgstr "Открыть и экспортировать"
 
 #. command label
 #: crates/engine/src/cmd/mail.rs
-#, fuzzy
 msgid "Open Attachment"
 msgstr "Открыть вложение"
 
@@ -13772,6 +13728,11 @@ msgid "OpenPGP key"
 msgstr "Ключ OpenPGP"
 
 #. interface
+#: apps/mailcraft/src/file_dialogs.rs
+msgid "OpenPGP secret keys (.asc, .gpg, .key, .pgp)"
+msgstr "Закрытые ключи OpenPGP (.asc, .gpg, .key, .pgp)"
+
+#. interface
 #: crates/ui-egui/src/open_shared.rs
 #, fuzzy
 msgid "Opened the calendar of {name}. It is listed under Shared Calendars, on this computer only."
@@ -13869,7 +13830,6 @@ msgstr "Необязательный"
 
 #. command label, interface, name, ribbon location
 #: crates/engine/src/cmd/calendar.rs crates/engine/src/cmd/calendar/invitation.rs crates/engine/src/cmd/calendar_extra.rs crates/engine/src/cmd/calendar_settings.rs crates/engine/src/cmd/compose.rs crates/engine/src/cmd/encrypting.rs crates/engine/src/cmd/file.rs crates/engine/src/cmd/folder.rs crates/engine/src/cmd/keys.rs crates/engine/src/cmd/send_later.rs crates/engine/src/cmd/signing.rs crates/engine/src/cmd/zones.rs crates/ui-egui/src/backstage.rs crates/ui-egui/src/lib.rs crates/ui-egui/src/menubar.rs
-#, fuzzy
 msgid "Options"
 msgstr "Параметры"
 
@@ -13887,7 +13847,6 @@ msgstr "Оранжевый"
 
 #. interface
 #: crates/ui-egui/src/i18n.rs
-#, fuzzy
 msgid "Orange category"
 msgstr "Оранжевая категория"
 
@@ -13989,7 +13948,6 @@ msgstr "Нет на месте"
 
 #. name
 #: crates/model/src/mailbox.rs
-#, fuzzy
 msgid "Outbox"
 msgstr "Исходящие"
 
@@ -14247,9 +14205,8 @@ msgstr "В разработке"
 
 #. android, command label, interface, name, ribbon location
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/CalendarEditor.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/Navigation.kt crates/engine/src/cmd/people.rs crates/engine/src/cmd/people_merge.rs crates/engine/src/cmd/view.rs crates/engine/src/session.rs crates/ui-egui/src/people_view.rs
-#, fuzzy
 msgid "People"
-msgstr "Люди"
+msgstr "Контакты"
 
 #. android
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/CalendarEditor.kt
@@ -14358,6 +14315,16 @@ msgstr "Размер изображения"
 #, fuzzy
 msgid "Pictures"
 msgstr "Изображения"
+
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+msgid "Pictures (PNG, JPEG, GIF)"
+msgstr "Изображения (PNG, JPEG, GIF)"
+
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+msgid "Pictures (PNG, JPEG, GIF, WebP)"
+msgstr "Изображения (PNG, JPEG, GIF, WebP)"
 
 #. android, interface
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/PicturesSettings.kt crates/ui-egui/src/reading/remote.rs
@@ -14779,6 +14746,11 @@ msgid "Public folder"
 msgstr "Общая папка"
 
 #. interface
+#: apps/mailcraft/src/file_dialogs.rs
+msgid "Public keys (.cer, .crt, .der, .pem, .asc, .gpg, .pgp)"
+msgstr "Открытые ключи (.cer, .crt, .der, .pem, .asc, .gpg, .pgp)"
+
+#. interface
 #: crates/ui-egui/src/security.rs
 #, fuzzy
 msgid "Public keys kept ({n}):"
@@ -14798,7 +14770,6 @@ msgstr "Фиолетовый"
 
 #. interface
 #: crates/ui-egui/src/i18n.rs
-#, fuzzy
 msgid "Purple category"
 msgstr "Фиолетовая категория"
 
@@ -15006,9 +14977,8 @@ msgstr "Получено в период"
 
 #. interface
 #: crates/ui-egui/src/forms.rs
-#, fuzzy
 msgid "Received between takes one day or two (YYYY-MM-DD), the earlier first."
-msgstr "Для «Получено в период» укажите один или два дня (ГГГГ-ММ-ДД), сначала более ранний."
+msgstr "Укажите одну или две даты получения в формате ДД.ММ.ГГГГ. Сначала введите более раннюю дату."
 
 #. what a command says
 #: crates/engine/src/cmd/graph_down.rs
@@ -15100,13 +15070,11 @@ msgstr "Повторение"
 
 #. interface
 #: crates/ui-egui/src/i18n.rs
-#, fuzzy
 msgid "Red category"
 msgstr "Красная категория"
 
 #. command label, name
 #: crates/engine/src/cmd/edit.rs crates/ui-egui/src/menubar.rs
-#, fuzzy
 msgid "Redo"
 msgstr "Повторить"
 
@@ -15184,7 +15152,6 @@ msgstr "Напомнить, если никто не ответит до:"
 
 #. android, command label, interface, ribbon
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/CalendarEditor.kt crates/engine/src/cmd/calendar.rs crates/ui-egui/src/forms.rs crates/ui-egui/src/ribbon.rs crates/ui-egui/src/tasks_view.rs
-#, fuzzy
 msgid "Reminder"
 msgstr "Напоминание"
 
@@ -15224,7 +15191,6 @@ msgstr "Удалить"
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid ""
 "Remove\n"
 "Attachment"
@@ -15240,7 +15206,6 @@ msgstr "Удалить учётную запись"
 
 #. command label, interface
 #: crates/engine/src/cmd/compose.rs crates/engine/src/cmd/mail.rs crates/ui-egui/src/compose.rs crates/ui-egui/src/reading.rs
-#, fuzzy
 msgid "Remove Attachment"
 msgstr "Удалить вложение"
 
@@ -15334,7 +15299,6 @@ msgstr "Удалить повторение"
 
 #. command label, interface
 #: crates/engine/src/cmd/followup.rs crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid "Remove Reminder"
 msgstr "Удалить напоминание"
 
@@ -15416,9 +15380,8 @@ msgstr "Удалить из избранного"
 
 #. command label
 #: crates/engine/src/cmd/junk.rs
-#, fuzzy
 msgid "Remove from Safe or Blocked Senders"
-msgstr "Удалить из надёжных или заблокированных отправителей"
+msgstr "Удалить из списка надёжных или заблокированных отправителей"
 
 #. android
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/ComposerScreen.kt
@@ -15648,13 +15611,11 @@ msgstr "Ответы и пересылки"
 
 #. android, command label, interface, ribbon
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/NoticeActions.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/NoticeButtons.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/Reply.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/RowActionsSheet.kt crates/engine/src/cmd/compose.rs crates/ui-egui/src/compose.rs crates/ui-egui/src/mail_view.rs crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid "Reply"
 msgstr "Ответить"
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid ""
 "Reply\n"
 "All"
@@ -15664,19 +15625,16 @@ msgstr ""
 
 #. command label, interface
 #: crates/engine/src/cmd/compose.rs crates/ui-egui/src/mail_view.rs
-#, fuzzy
 msgid "Reply All"
 msgstr "Ответить всем"
 
 #. android, interface
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/Reply.kt crates/ui-egui/src/compose.rs
-#, fuzzy
 msgid "Reply all"
 msgstr "Ответить всем"
 
 #. command label, interface, ribbon
 #: crates/engine/src/cmd/compose.rs crates/ui-egui/src/mail_view.rs crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid "Reply and Delete"
 msgstr "Ответить и удалить"
 
@@ -15688,7 +15646,6 @@ msgstr "Ответить письмом"
 
 #. interface
 #: crates/ui-egui/src/compose.rs
-#, fuzzy
 msgid "Reply to"
 msgstr "Адрес для ответа"
 
@@ -15700,9 +15657,8 @@ msgstr "Отвечать людям вне моей организации"
 
 #. command label, ribbon
 #: crates/engine/src/cmd/calendar.rs crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid "Reply with Meeting"
-msgstr "Ответить собранием"
+msgstr "Ответить приглашением на собрание"
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
@@ -15962,7 +15918,6 @@ msgstr "Изменения правил к отправке"
 
 #. interface, ribbon
 #: crates/ui-egui/src/forms.rs crates/ui-egui/src/mail_view.rs crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid "Rules"
 msgstr "Правила"
 
@@ -16092,7 +16047,6 @@ msgstr "Грусть"
 
 #. interface
 #: crates/ui-egui/src/forms/junk.rs
-#, fuzzy
 msgid "Safe Senders"
 msgstr "Надёжные отправители"
 
@@ -16148,7 +16102,6 @@ msgstr "Сохранить и закрыть"
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid ""
 "Save All\n"
 "Attachments"
@@ -16374,12 +16327,11 @@ msgstr "Файл {name} сохранён"
 
 #. interface
 #: crates/ui-egui/src/files.rs
-#, fuzzy
 msgid "Saved {name}: only its first {n} page was written, the rest is left out"
 msgid_plural "Saved {name}: only its first {n} pages were written, the rest is left out"
-msgstr[0] "Файл {name} сохранён: записана только первая {n} страница, остальные пропущены"
-msgstr[1] "Файл {name} сохранён: записаны только первые {n} страницы, остальные пропущены"
-msgstr[2] "Файл {name} сохранён: записаны только первые {n} страниц, остальные пропущены"
+msgstr[0] "Файл {name} сохранён. Страниц с начала документа: {n}. Остальные пропущены."
+msgstr[1] "Файл {name} сохранён. Страниц с начала документа: {n}. Остальные пропущены."
+msgstr[2] "Файл {name} сохранён. Страниц с начала документа: {n}. Остальные пропущены."
 
 #. interface
 #: crates/ui-egui/src/files.rs
@@ -16425,21 +16377,19 @@ msgstr "Сохранение почтового ящика…"
 
 #. interface
 #: crates/ui-egui/src/lib.rs
-#, fuzzy
 msgid "Saving the mailbox… writing {done} of {n} body and attachment"
 msgid_plural "Saving the mailbox… writing {done} of {n} bodies and attachments"
-msgstr[0] "Сохранение почтового ящика… записано {done} из {n} текста и вложения"
-msgstr[1] "Сохранение почтового ящика… записано {done} из {n} текстов и вложений"
-msgstr[2] "Сохранение почтового ящика… записано {done} из {n} текстов и вложений"
+msgstr[0] "Сохранение почтового ящика… Тексты писем и вложения: {done} из {n}"
+msgstr[1] "Сохранение почтового ящика… Тексты писем и вложения: {done} из {n}"
+msgstr[2] "Сохранение почтового ящика… Тексты писем и вложения: {done} из {n}"
 
 #. interface
 #: crates/ui-egui/src/lib.rs
-#, fuzzy
 msgid "Saving the mailbox… {done} of {n} message"
 msgid_plural "Saving the mailbox… {done} of {n} messages"
-msgstr[0] "Сохранение почтового ящика… {done} из {n} сообщения"
-msgstr[1] "Сохранение почтового ящика… {done} из {n} сообщений"
-msgstr[2] "Сохранение почтового ящика… {done} из {n} сообщений"
+msgstr[0] "Сохранение почтового ящика… Сообщения: {done} из {n}"
+msgstr[1] "Сохранение почтового ящика… Сообщения: {done} из {n}"
+msgstr[2] "Сохранение почтового ящика… Сообщения: {done} из {n}"
 
 #. interface
 #: crates/ui-egui/src/lib.rs
@@ -16527,7 +16477,6 @@ msgstr "Скрипты и агенты"
 
 #. command label, interface, ribbon, ribbon location
 #: crates/engine/src/cmd/search_server.rs crates/engine/src/cmd/view.rs crates/engine/src/cmd/view/display.rs crates/ui-egui/src/advanced_search.rs crates/ui-egui/src/lib.rs crates/ui-egui/src/meeting_dialogs/share.rs crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid "Search"
 msgstr "Поиск"
 
@@ -16613,15 +16562,13 @@ msgstr "Где искать"
 
 #. android, interface
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/MailListBar.kt crates/ui-egui/src/chrome.rs
-#, fuzzy
 msgid "Search mail"
 msgstr "Поиск в почте"
 
 #. interface
 #: crates/ui-egui/src/chrome.rs
-#, fuzzy
 msgid "Search mail (try from:, has:attachment, is:unread)"
-msgstr "Поиск в почте (например, from:, has:attachment, is:unread)"
+msgstr "Поиск в почте (from:, has:attachment, is:unread)"
 
 #. android, interface
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/PeopleScreen.kt crates/ui-egui/src/chrome.rs
@@ -16757,9 +16704,8 @@ msgstr "Выберите задачу"
 
 #. interface
 #: crates/ui-egui/src/reading.rs
-#, fuzzy
 msgid "Select an item to read"
-msgstr "Выберите элемент для чтения"
+msgstr "Выберите письмо, чтобы прочитать его"
 
 #. interface
 #: crates/ui-egui/src/reading/select.rs
@@ -16799,7 +16745,6 @@ msgstr "Отправка и получение"
 
 #. ribbon location
 #: crates/engine/src/cmd/account.rs crates/engine/src/cmd/auto_replies.rs crates/engine/src/cmd/calendar_settings.rs crates/engine/src/cmd/calendar_subscribed.rs crates/engine/src/cmd/categories_remote.rs crates/engine/src/cmd/contacts_remote.rs crates/engine/src/cmd/dav_sync.rs crates/engine/src/cmd/ews_directory.rs crates/engine/src/cmd/ews_mail.rs crates/engine/src/cmd/followup.rs crates/engine/src/cmd/graph_mail.rs crates/engine/src/cmd/graph_send.rs crates/engine/src/cmd/jmap_mail.rs crates/engine/src/cmd/remote.rs crates/engine/src/cmd/rules_remote.rs crates/engine/src/cmd/send_later.rs crates/engine/src/cmd/send_receive.rs crates/engine/src/cmd/snooze.rs crates/engine/src/cmd/sync_progress.rs crates/engine/src/cmd/tasks_remote.rs crates/engine/src/cmd/zimbra_mail.rs crates/ui-egui/src/lib.rs
-#, fuzzy
 msgid "Send / Receive"
 msgstr "Отправка и получение"
 
@@ -17052,7 +16997,6 @@ msgstr[2] "Отправить {n} локальных задач в To Do учё�
 
 #. interface, ribbon
 #: crates/ui-egui/src/chrome.rs crates/ui-egui/src/dialogs.rs crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid "Send/Receive"
 msgstr "Отправка и получение"
 
@@ -17263,7 +17207,6 @@ msgstr "«{subject}» отправлено без уведомления о до
 
 #. name
 #: crates/model/src/mailbox.rs
-#, fuzzy
 msgid "Sent Items"
 msgstr "Отправленные"
 
@@ -17413,7 +17356,6 @@ msgstr "Настройка учётной записи неожиданно пр
 
 #. android, interface, ribbon location
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/AppDrawer.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/SettingsScreen.kt crates/engine/src/cmd/signing.rs crates/ui-egui/src/backstage.rs
-#, fuzzy
 msgid "Settings"
 msgstr "Настройки"
 
@@ -18162,6 +18104,11 @@ msgstr "Подпись"
 #, fuzzy
 msgid "Signature file:"
 msgstr "Файл подписи:"
+
+#. interface
+#: apps/mailcraft/src/file_dialogs.rs
+msgid "Signature files"
+msgstr "Файлы подписей"
 
 #. interface
 #: crates/ui-egui/src/signature_files.rs
@@ -19041,7 +18988,6 @@ msgstr "Задача:"
 
 #. android, command label, interface, name, ribbon location
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/Navigation.kt crates/engine/src/cmd/tasks.rs crates/engine/src/cmd/todo.rs crates/engine/src/cmd/view.rs crates/engine/src/session.rs crates/ui-egui/src/printing.rs crates/ui-egui/src/tasks_view.rs
-#, fuzzy
 msgid "Tasks"
 msgstr "Задачи"
 
@@ -19632,6 +19578,11 @@ msgstr "Адрес календаря"
 #, fuzzy
 msgid "The approval didn't go through."
 msgstr "Одобрение не прошло."
+
+#. interface
+#: apps/mailcraft/src/opened_files.rs
+msgid "The attachment couldn't be written to be opened: save it with Save As instead."
+msgstr "Не удалось записать вложение на диск для открытия. Воспользуйтесь командой «Сохранить как»."
 
 #. interface
 #: crates/ui-egui/src/attachment_preview.rs
@@ -22491,9 +22442,8 @@ msgstr "Этот почтовый ящик находится в Microsoft 365"
 
 #. interface
 #: crates/ui-egui/src/chrome.rs
-#, fuzzy
 msgid "This mailbox is on this device only"
-msgstr "Этот почтовый ящик есть только на этом устройстве"
+msgstr "Почтовый ящик хранится только на этом устройстве"
 
 #. interface
 #: crates/ui-egui/src/unconfirmed.rs
@@ -22982,13 +22932,11 @@ msgstr "Плотнее"
 
 #. interface
 #: crates/ui-egui/src/forms.rs crates/ui-egui/src/reminder_dialog.rs crates/ui-egui/src/send_later.rs
-#, fuzzy
 msgid "Time"
 msgstr "Время"
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid ""
 "Time\n"
 "Scale"
@@ -22998,43 +22946,36 @@ msgstr ""
 
 #. command label, ribbon
 #: crates/engine/src/cmd/calendar_extra.rs crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid "Time Scale"
 msgstr "Масштаб времени"
 
 #. command label
 #: crates/engine/src/cmd/zones.rs
-#, fuzzy
 msgid "Time Zone"
 msgstr "Часовой пояс"
 
 #. command label, interface
 #: crates/engine/src/cmd/zones.rs crates/ui-egui/src/forms.rs
-#, fuzzy
 msgid "Time Zones"
 msgstr "Часовые пояса"
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
-#, fuzzy
 msgid "Time scale"
-msgstr "Шкала времени"
+msgstr "Масштаб времени"
 
 #. interface
 #: crates/ui-egui/src/backstage.rs
-#, fuzzy
 msgid "Time zone"
 msgstr "Часовой пояс"
 
 #. what a command says
 #: crates/engine/src/cmd/calendar/share.rs
-#, fuzzy
 msgid "Time zone:"
 msgstr "Часовой пояс:"
 
 #. interface
 #: crates/ui-egui/src/forms.rs
-#, fuzzy
 msgid "Time zones"
 msgstr "Часовые пояса"
 
@@ -23046,7 +22987,6 @@ msgstr "Название"
 
 #. android, interface
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/ComposerScreen.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/MessageHeader.kt crates/ui-egui/src/advanced_search.rs crates/ui-egui/src/compose.rs crates/ui-egui/src/mail_view/columns.rs crates/ui-egui/src/meeting_dialogs.rs crates/ui-egui/src/meeting_dialogs/share.rs
-#, fuzzy
 msgid "To"
 msgstr "Кому"
 
@@ -23190,7 +23130,6 @@ msgstr "Кому: {names}"
 
 #. android, command label, interface, name, ribbon
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/CalendarScreen.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/CalendarSpeech.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/DueDates.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/Navigation.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/TaskEditorScreen.kt crates/engine/src/cmd/view.rs crates/engine/src/session.rs crates/time/src/lib.rs crates/ui-egui/src/calendar_view.rs crates/ui-egui/src/date_picker.rs crates/ui-egui/src/forms.rs crates/ui-egui/src/ribbon.rs crates/ui-egui/src/tasks_view.rs
-#, fuzzy
 msgid "Today"
 msgstr "Сегодня"
 
@@ -23202,7 +23141,6 @@ msgstr "Не удалось прочитать сводку на сегодня.
 
 #. android, interface, name, ribbon
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/DueDates.kt apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/TaskEditorScreen.kt crates/ui-egui/src/forms.rs crates/ui-egui/src/ribbon.rs crates/ui-egui/src/tasks_view.rs
-#, fuzzy
 msgid "Tomorrow"
 msgstr "Завтра"
 
@@ -23484,19 +23422,17 @@ msgstr "Непрочитанные сообщения в самой папке"
 
 #. ribbon
 #: crates/ui-egui/src/ribbon.rs
-#, fuzzy
 msgid ""
 "Unread/\n"
 "Read"
 msgstr ""
-"Непрочитанное/\n"
-"прочитанное"
+"Прочитано/\n"
+"не прочитано"
 
 #. command label
 #: crates/engine/src/cmd/mail.rs
-#, fuzzy
 msgid "Unread/ Read"
-msgstr "Непрочитанное/прочитанное"
+msgstr "Прочитано / не прочитано"
 
 #. interface
 #: crates/ui-egui/src/chrome.rs
@@ -23710,9 +23646,8 @@ msgstr "Использовать кнопки голосования"
 
 #. interface
 #: crates/ui-egui/src/forms.rs
-#, fuzzy
 msgid "Use YYYY-MM-DD"
-msgstr "Используйте формат ГГГГ-ММ-ДД"
+msgstr "Введите дату в формате ДД.ММ.ГГГГ"
 
 #. interface
 #: crates/ui-egui/src/account_setup.rs
@@ -23860,7 +23795,6 @@ msgstr "Версия {version} готова:"
 
 #. android, name, ribbon location
 #: apps/mailcraft-android/app/src/main/kotlin/work/mailcraft/android/ReadingToolbar.kt crates/engine/src/cmd/calendar_extra.rs crates/engine/src/cmd/calendar_settings.rs crates/engine/src/cmd/people.rs crates/engine/src/cmd/tasks.rs crates/engine/src/cmd/view.rs crates/engine/src/cmd/view/display.rs crates/ui-egui/src/lib.rs crates/ui-egui/src/menubar.rs
-#, fuzzy
 msgid "View"
 msgstr "Вид"
 
@@ -24458,10 +24392,9 @@ msgid "Write your signature"
 msgstr "Напишите подпись"
 
 #. interface
-#: crates/ui-egui/src/forms.rs
-#, fuzzy
+#: crates/ui-egui/src/forms.rs crates/ui-egui/src/reminder_dialog.rs
 msgid "YYYY-MM-DD"
-msgstr "ГГГГ-ММ-ДД"
+msgstr "ДД.ММ.ГГГГ"
 
 #. name
 #: crates/ui-egui/src/account_setup.rs
@@ -24483,7 +24416,6 @@ msgstr "Жёлтый"
 
 #. interface
 #: crates/ui-egui/src/i18n.rs
-#, fuzzy
 msgid "Yellow category"
 msgstr "Жёлтая категория"
 
@@ -26199,84 +26131,72 @@ msgstr "несоответствие"
 
 #. date and time
 #: crates/i18n/src/date.rs
-#, fuzzy
 msgctxt "month, standing alone"
 msgid "April"
 msgstr "Апрель"
 
 #. date and time
 #: crates/i18n/src/date.rs
-#, fuzzy
 msgctxt "month, standing alone"
 msgid "August"
 msgstr "Август"
 
 #. date and time
 #: crates/i18n/src/date.rs
-#, fuzzy
 msgctxt "month, standing alone"
 msgid "December"
 msgstr "Декабрь"
 
 #. date and time
 #: crates/i18n/src/date.rs
-#, fuzzy
 msgctxt "month, standing alone"
 msgid "February"
 msgstr "Февраль"
 
 #. date and time
 #: crates/i18n/src/date.rs
-#, fuzzy
 msgctxt "month, standing alone"
 msgid "January"
 msgstr "Январь"
 
 #. date and time
 #: crates/i18n/src/date.rs
-#, fuzzy
 msgctxt "month, standing alone"
 msgid "July"
 msgstr "Июль"
 
 #. date and time
 #: crates/i18n/src/date.rs
-#, fuzzy
 msgctxt "month, standing alone"
 msgid "June"
 msgstr "Июнь"
 
 #. date and time
 #: crates/i18n/src/date.rs
-#, fuzzy
 msgctxt "month, standing alone"
 msgid "March"
 msgstr "Март"
 
 #. date and time
 #: crates/i18n/src/date.rs
-#, fuzzy
 msgctxt "month, standing alone"
 msgid "May"
 msgstr "Май"
 
 #. date and time
 #: crates/i18n/src/date.rs
-#, fuzzy
 msgctxt "month, standing alone"
 msgid "November"
 msgstr "Ноябрь"
 
 #. date and time
 #: crates/i18n/src/date.rs
-#, fuzzy
 msgctxt "month, standing alone"
 msgid "October"
 msgstr "Октябрь"
 
 #. date and time
 #: crates/i18n/src/date.rs
-#, fuzzy
 msgctxt "month, standing alone"
 msgid "September"
 msgstr "Сентябрь"
@@ -27273,14 +27193,12 @@ msgstr[2] "лет"
 
 #. what a command says
 #: crates/model/src/calendar.rs
-#, fuzzy
 msgctxt "repeat rule"
 msgid ", until {date}"
 msgstr ", до {date}"
 
 #. what a command says
 #: crates/model/src/calendar.rs
-#, fuzzy
 msgctxt "repeat rule"
 msgid ", {n} time"
 msgid_plural ", {n} times"
@@ -27290,122 +27208,108 @@ msgstr[2] ", {n} раз"
 
 #. what a command says
 #: crates/model/src/calendar.rs
-#, fuzzy
 msgctxt "repeat rule"
 msgid "Every day"
 msgstr "Каждый день"
 
 #. what a command says
 #: crates/model/src/calendar.rs
-#, fuzzy
 msgctxt "repeat rule"
 msgid "Every day on {days}"
 msgstr "Ежедневно {days}"
 
 #. what a command says
 #: crates/model/src/calendar.rs
-#, fuzzy
 msgctxt "repeat rule"
 msgid "Every month on day {day}"
 msgstr "Каждый месяц {day}-го числа"
 
 #. what a command says
 #: crates/model/src/calendar.rs
-#, fuzzy
 msgctxt "repeat rule"
 msgid "Every month {on_nth}"
 msgstr "Каждый месяц {on_nth}"
 
 #. what a command says
 #: crates/model/src/calendar.rs
-#, fuzzy
 msgctxt "repeat rule"
 msgid "Every week on {days}"
 msgstr "Каждую неделю {days}"
 
 #. what a command says
 #: crates/model/src/calendar.rs
-#, fuzzy
 msgctxt "repeat rule"
 msgid "Every year on {month} {day}"
 msgstr "Каждый год {day} {month}"
 
 #. what a command says
 #: crates/model/src/calendar.rs
-#, fuzzy
 msgctxt "repeat rule"
 msgid "Every year {on_nth} of {month}"
 msgstr "Каждый год {on_nth} {month}"
 
 #. what a command says
 #: crates/model/src/calendar.rs
-#, fuzzy
 msgctxt "repeat rule"
 msgid "Every {n} day"
 msgid_plural "Every {n} days"
-msgstr[0] "Каждый {n} день"
-msgstr[1] "Каждые {n} дня"
-msgstr[2] "Каждые {n} дней"
+msgstr[0] "Раз в {n} день"
+msgstr[1] "Раз в {n} дня"
+msgstr[2] "Раз в {n} дней"
 
 #. what a command says
 #: crates/model/src/calendar.rs
-#, fuzzy
 msgctxt "repeat rule"
 msgid "Every {n} day on {days}"
 msgid_plural "Every {n} days on {days}"
-msgstr[0] "Каждый {n} день {days}"
-msgstr[1] "Каждые {n} дня {days}"
-msgstr[2] "Каждые {n} дней {days}"
+msgstr[0] "Раз в {n} день {days}"
+msgstr[1] "Раз в {n} дня {days}"
+msgstr[2] "Раз в {n} дней {days}"
 
 #. what a command says
 #: crates/model/src/calendar.rs
-#, fuzzy
 msgctxt "repeat rule"
 msgid "Every {n} month on day {day}"
 msgid_plural "Every {n} months on day {day}"
-msgstr[0] "Каждый {n} месяц {day}-го числа"
-msgstr[1] "Каждые {n} месяца {day}-го числа"
-msgstr[2] "Каждые {n} месяцев {day}-го числа"
+msgstr[0] "Раз в {n} месяц {day}-го числа"
+msgstr[1] "Раз в {n} месяца {day}-го числа"
+msgstr[2] "Раз в {n} месяцев {day}-го числа"
 
 #. what a command says
 #: crates/model/src/calendar.rs
-#, fuzzy
 msgctxt "repeat rule"
 msgid "Every {n} month {on_nth}"
 msgid_plural "Every {n} months {on_nth}"
-msgstr[0] "Каждый {n} месяц {on_nth}"
-msgstr[1] "Каждые {n} месяца {on_nth}"
-msgstr[2] "Каждые {n} месяцев {on_nth}"
+msgstr[0] "Раз в {n} месяц {on_nth}"
+msgstr[1] "Раз в {n} месяца {on_nth}"
+msgstr[2] "Раз в {n} месяцев {on_nth}"
 
 #. what a command says
 #: crates/model/src/calendar.rs
-#, fuzzy
 msgctxt "repeat rule"
 msgid "Every {n} week on {days}"
 msgid_plural "Every {n} weeks on {days}"
-msgstr[0] "Каждую {n} неделю {days}"
-msgstr[1] "Каждые {n} недели {days}"
-msgstr[2] "Каждые {n} недель {days}"
+msgstr[0] "Раз в {n} неделю {days}"
+msgstr[1] "Раз в {n} недели {days}"
+msgstr[2] "Раз в {n} недель {days}"
 
 #. what a command says
 #: crates/model/src/calendar.rs
-#, fuzzy
 msgctxt "repeat rule"
 msgid "Every {n} year on {month} {day}"
 msgid_plural "Every {n} years on {month} {day}"
-msgstr[0] "Каждый {n} год {day} {month}"
-msgstr[1] "Каждые {n} года {day} {month}"
-msgstr[2] "Каждые {n} лет {day} {month}"
+msgstr[0] "Раз в {n} год {day} {month}"
+msgstr[1] "Раз в {n} года {day} {month}"
+msgstr[2] "Раз в {n} лет {day} {month}"
 
 #. what a command says
 #: crates/model/src/calendar.rs
-#, fuzzy
 msgctxt "repeat rule"
 msgid "Every {n} year {on_nth} of {month}"
 msgid_plural "Every {n} years {on_nth} of {month}"
-msgstr[0] "Каждый {n} год {on_nth} {month}"
-msgstr[1] "Каждые {n} года {on_nth} {month}"
-msgstr[2] "Каждые {n} лет {on_nth} {month}"
+msgstr[0] "Раз в {n} год {on_nth} {month}"
+msgstr[1] "Раз в {n} года {on_nth} {month}"
+msgstr[2] "Раз в {n} лет {on_nth} {month}"
 
 #. what a command says
 #: crates/model/src/calendar.rs

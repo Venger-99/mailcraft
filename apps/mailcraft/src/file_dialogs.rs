@@ -14,7 +14,7 @@ use std::future::Future;
 use std::pin::Pin;
 use std::sync::mpsc::{Receiver, Sender, channel};
 
-use mailcraft_ui_egui::FileDialogRequest;
+use mailcraft_ui_egui::{FileDialogRequest, tl, tl_later};
 
 /// A dialog the app asked for, with the channel its answer goes back through.
 type Request = (FileDialogRequest, Sender<Option<Vec<String>>>);
@@ -86,33 +86,33 @@ impl Launcher {
 
 type Filter = (&'static str, &'static [&'static str]);
 
-const ALL: Filter = ("All files", &["*"]);
+const ALL: Filter = (tl_later!("All files"), &["*"]);
 
 /// The file types Open offers, by what the file is for: a mailbox to open, something to import,
 /// or anything at all to attach. `macos`: its open panel merges every filter into one list of
 /// extensions and has no "*", so for Import it gets none (every file stays pickable).
 fn filter_list(purpose: &str, macos: bool) -> Vec<Filter> {
     match purpose {
-        "signatureFile" => vec![("Signature files", &["txt", "text", "htm", "html", "png", "jpg", "jpeg", "gif"])],
-        "mailbox" => vec![("MailCraft mailbox", &["mailcraft", "json"]), ALL],
+        "signatureFile" => vec![(tl_later!("Signature files"), &["txt", "text", "htm", "html", "png", "jpg", "jpeg", "gif"])],
+        "mailbox" => vec![(tl_later!("MailCraft mailbox"), &["mailcraft", "json"]), ALL],
         // An mbox file often has no extension (Thunderbird's `Inbox`, `Sent`), and Import reads a
         // file by what it holds, so All files comes first and is the one the dialog opens on
         // (#1768).
         "import" if macos => vec![],
         "import" => vec![
             ALL,
-            ("Mail, calendar and contact files", &["eml", "mbox", "mbx", "ics", "ical", "vcf", "vcard"]),
-            ("Messages", &["eml", "mbox", "mbx"]),
-            ("Calendars", &["ics", "ical"]),
-            ("Contacts", &["vcf", "vcard"]),
+            (tl_later!("Mail, calendar and contact files"), &["eml", "mbox", "mbx", "ics", "ical", "vcf", "vcard"]),
+            (tl_later!("Messages"), &["eml", "mbox", "mbx"]),
+            (tl_later!("Calendars"), &["ics", "ical"]),
+            (tl_later!("Contacts"), &["vcf", "vcard"]),
         ],
-        "pst" => vec![(".pst files", &["pst"]), ALL],
-        "picture" => vec![("Pictures (PNG, JPEG, GIF)", &["png", "jpg", "jpeg", "gif"])],
-        "bodyPicture" => vec![("Pictures (PNG, JPEG, GIF, WebP)", &["png", "jpg", "jpeg", "gif", "webp"])],
-        "privateKeySmime" => vec![("Certificate files (.p12, .pfx)", &["p12", "pfx"]), ALL],
-        "privateKeyOpenpgp" => vec![("OpenPGP secret keys (.asc, .gpg, .key, .pgp)", &["asc", "gpg", "key", "pgp"]), ALL],
+        "pst" => vec![(tl_later!(".pst files"), &["pst"]), ALL],
+        "picture" => vec![(tl_later!("Pictures (PNG, JPEG, GIF)"), &["png", "jpg", "jpeg", "gif"])],
+        "bodyPicture" => vec![(tl_later!("Pictures (PNG, JPEG, GIF, WebP)"), &["png", "jpg", "jpeg", "gif", "webp"])],
+        "privateKeySmime" => vec![(tl_later!("Certificate files (.p12, .pfx)"), &["p12", "pfx"]), ALL],
+        "privateKeyOpenpgp" => vec![(tl_later!("OpenPGP secret keys (.asc, .gpg, .key, .pgp)"), &["asc", "gpg", "key", "pgp"]), ALL],
         "publicKey" | "cardKey" => {
-            vec![("Public keys (.cer, .crt, .der, .pem, .asc, .gpg, .pgp)", &["cer", "crt", "der", "pem", "asc", "gpg", "pgp"]), ALL]
+            vec![(tl_later!("Public keys (.cer, .crt, .der, .pem, .asc, .gpg, .pgp)"), &["cer", "crt", "der", "pem", "asc", "gpg", "pgp"]), ALL]
         }
         _ => vec![],
     }
@@ -131,7 +131,7 @@ fn signature_home(home: Option<std::ffi::OsString>, profile: Option<std::ffi::Os
 
 fn open_filters(d: rfd::AsyncFileDialog, purpose: &str) -> rfd::AsyncFileDialog {
     let d = if purpose == "signatureFile" { signature_directory(d) } else { d };
-    filter_list(purpose, cfg!(target_os = "macos")).into_iter().fold(d, |d, (name, exts)| d.add_filter(name, exts))
+    filter_list(purpose, cfg!(target_os = "macos")).into_iter().fold(d, |d, (name, exts)| d.add_filter(tl!(name), exts))
 }
 
 #[cfg(test)]
